@@ -7,7 +7,8 @@ Fue creado con este fin. Una herramienta que cualquier navegador pueda entender.
 * Las aplicaciones más poderosas del mundo están integradas en JavaScript. Actualmente no hay manera de trabajar en el mundo del desarrollo sin este lenguaje de una forma u otra. **Gmail**, **Twitter**, o **Facebook** se han creado con JavaScript y lo usan de forma extensiva.  
 
   
-![Captura de pantalla 2025-06-09 231639](https://github.com/user-attachments/assets/c6a9fa95-b369-435e-8349-6e981a17ec20)  
+  
+![Captura de pantalla 2025-06-09 230554](https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2)
 
 Un ejemplo claro es Google que ha creado su propio marco de JavaScript para su uso propio. Tomaron este lenguaje y construyeron sus propios sistemas.  
 
@@ -26,7 +27,76 @@ Para crear una aplicación que pueda usar la cámara de un teléfono, verificar 
 
 * Este lenguaje de programación es uno de los recursos más poderosos para automatizar el flujo de trabajo.  
 
-Un ejemplo de esto es si en una aplicación necesitas actualizar y seguir a un grupo grande de personas. En lugar de ir una por una manualmente dando click y escribir algo. Con JavaScript puedes crear un simple script que se ejecuta y automatiza el trabajo. En un segundo tienes el trabajo echo porque JavaScript lo hace con un poco de código.
+Un ejemplo de esto es si en una aplicación necesitas actualizar y seguir a un grupo grande de personas. En lugar de ir una por una manualmente dando click y escribir algo. Con JavaScript puedes crear un simple script que se ejecuta y automatiza el trabajo. En un segundo tienes el trabajo echo porque JavaScript lo hace con un poco de código.  
+
+* La principal diferencia de JavaScript radica en su flexibilidad, su papel fundamental en el desarrollo web interactivo y su capacidad de ser utilizado tanto en el front-end como en el back-end , lo que lo convierte en un lenguaje muy potente y versátil en el panorama actual de la programación.  
+
+# TIPOS DE DATOS EN JAVASCRIPT  
+
+Los tipos de datos es la forma en que JavaScript ve las cosas. Si tenemos variables, que es lo más común, es como JavaScript ve este tipo de variables. Por ejemplo si ve un enunciado con palabras o ve un número.  
+
+1. __Booleanos__. Es un tipo de datos que sólo acepta si es verdadero o falso.  
+
+2. **Null**. Es la esencia de cualquier valor, sólo puede ser uno. Null significa vacío. Es un dato nulo, vacío. 
+
+3. **Underfined**. Indefinido. Cuando tenemos algo en el código que simplemente es declarado y no se le da ningún valor. Te has podido olvidar o has omitido poner un valor. Por defecto cuando declaras una variable JavaScript va a establecer que es igual a underfined.  
+
+Null significa que unos datos están definidos. Tenemos acceso a la variable pero está vacía. Underfined significa que el valor no ha sido aún asignado, no está vacío, literalmente no hay valor que esté aún ahí.(Será asignado más tarde). 
+
+4. **Number**. Son tipos de datos numéricos. Son inmutables, lo que significa que una vez que se crea un valor primitivo, no se puede modificar.  
+
+5. **String**. Se usa para palabras y enunciados. Son tipos de datos en cadena de caracteres.  Se encierran entre comillas simples (') o dobles (").
+Son inmutables: cualquier operación que parezca modificar una cadena en realidad crea una nueva cadena.
+Ejemplo: "Hola Mundo", 'JavaScript'.
+
+6. **Symbol**. Los símbolos son como las cadenas pero más específicos. No pueden ser cambiados, sólo puede haber uno de ellos. Es un tipo de datos inmutable. Vale para trabajar con objetos.   
+
+
+# FUNCIONES DE STRING EN JAVASCRIPT  
+
+1. Obtener Subcadenas (Extraer partes de un string):
+Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
+
+substring(startIndex, endIndex): Extrae caracteres desde startIndex hasta endIndex - 1. No acepta índices negativos.
+slice(startIndex, endIndex): Similar a substring, pero acepta índices negativos (cuenta desde el final de la cadena).
+substr(startIndex, length) (Obsoleto/Desaconsejado): Extrae length caracteres a partir de startIndex. No se recomienda su uso en código nuevo.  
+
+2.Búsqueda y Reemplazo de Caracteres o Patrones:
+Esta funcionalidad permite encontrar la posición de un carácter o una subcadena, verificar si una cadena contiene otra, o reemplazar partes de una cadena por otras.
+
+Métodos principales:
+
+indexOf(searchValue, fromIndex): Retorna el índice de la primera ocurrencia de searchValue. Retorna -1 si no lo encuentra.
+lastIndexOf(searchValue, fromIndex): Retorna el índice de la última ocurrencia de searchValue.
+includes(searchValue, fromIndex): Retorna true si la cadena contiene searchValue, false en caso contrario.
+startsWith(searchValue, fromIndex): Retorna true si la cadena comienza con searchValue.
+endsWith(searchValue, length): Retorna true si la cadena termina con searchValue.
+replace(pattern, replacement): Reemplaza la primera ocurrencia de un patrón (puede ser una cadena o una expresión regular) por replacement.
+replaceAll(pattern, replacement): Reemplaza todas las ocurrencias de un patrón por replacement. (Más reciente, no disponible en IE).
+match(regexp): Busca un patrón (expresión regular) y devuelve un array con los resultados o null.  
+
+3. Modificación de la Cadena (Mayúsculas/Minúsculas, Recorte, División):
+Aquí se agrupan las operaciones que transforman la cadena completa o la dividen en partes, como cambiar el caso de las letras, eliminar espacios en blanco o convertirla en un array.
+
+Métodos principales:
+
+toUpperCase(): Convierte toda la cadena a mayúsculas.
+toLowerCase(): Convierte toda la cadena a minúsculas.
+trim(): Elimina los espacios en blanco (espacios, tabulaciones, saltos de línea) del principio y el final de la cadena.
+trimStart() (o trimLeft()): Elimina espacios del principio.
+trimEnd() (o trimRight()): Elimina espacios del final.
+split(separator, limit): Divide la cadena en un array de subcadenas, utilizando un separator (cadena o RegExp) como delimitador.  
+
+# CONDICIONAL EN JAVASCRIPT
+
+# OPERADOR TERNARIO  
+
+# DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN  
+
+# PALABRA CLAVE "THIS" EN JAVASCRIPT
+
+
+
 
 
   
