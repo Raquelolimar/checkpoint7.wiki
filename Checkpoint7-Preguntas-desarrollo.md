@@ -22,7 +22,11 @@ Para construir algo para Apple o Android necesitas JavaScript.
   
 ![Captura de pantalla 2025-06-09 233557](https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303)
 
-Para crear una aplicación que pueda usar la cámara de un teléfono, verificar la ubicación usar el pulsómetro... antes tenías que aprender un lenguaje o idioma para cada cosa. Ahora JavaScript hace posible todo esto.
+Para crear una aplicación que pueda usar la cámara de un teléfono, verificar la ubicación usar el pulsómetro... antes tenías que aprender un lenguaje o idioma para cada cosa. Ahora JavaScript hace posible todo esto.  
+
+* Este lenguaje de programación es uno de los recursos más poderosos para automatizar el flujo de trabajo.  
+
+Un ejemplo de esto es si en una aplicación necesitas actualizar y seguir a un grupo grande de personas. En lugar de ir una por una manualmente dando click y escribir algo. Con JavaScript puedes crear un simple script que se ejecuta y automatiza el trabajo. En un segundo tienes el trabajo echo porque JavaScript lo hace con un poco de código.
 
 
   
