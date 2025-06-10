@@ -196,7 +196,7 @@ if (age>=18){
 
 Si nuestra variable de edad es 16, nos devolverá "No puedes conducir" se ignora la primera condición porque no se cumple y como no es cierta se ejecuta la segunda opción. Si la variable es 20 nos dirá que "Puedes conducir", en este caso la primera opción es verdadera por lo tanto se ignora el resto del código.  
 
-3.## ELSE IF  
+3. ## ELSE IF  
 
 En este condicional tenemos que dar dos argumentos La sintaxis es parecida a _else_ aunque dentro de este condicional tenemos que poner más código.  
 
