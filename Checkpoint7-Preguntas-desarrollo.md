@@ -33,23 +33,31 @@ Un ejemplo de esto es si en una aplicación necesitas actualizar y seguir a un g
 
 # TIPOS DE DATOS EN JAVASCRIPT  
 
-Los tipos de datos es la forma en que JavaScript ve las cosas. Si tenemos variables, que es lo más común, es como JavaScript ve este tipo de variables. Por ejemplo si ve un enunciado con palabras o ve un número.  
+Los tipos de datos es la forma en que JavaScript ve las cosas. Si tenemos variables, que es lo más común, es como JavaScript ve este tipo de variables. Por ejemplo si ve un enunciado con palabras o ve un número.   
 
-1. __Booleanos__. Es un tipo de datos que sólo acepta si es verdadero o falso.  
+Son los tipos de datos más básicos y fundamentales en JavaScript. Son inmutables, lo que significa que una vez que se crea un valor, no se puede modificar.  
 
-2. **Null**. Es la esencia de cualquier valor, sólo puede ser uno. Null significa vacío. Es un dato nulo, vacío. 
+1. __Booleanos__. Es un tipo de datos que sólo acepta si es verdadero o falso. Representa un valor lógico.
+Se usa comúnmente para condicionales.
+Ejemplo:  true (verdadero) o false (falso). 
+
+2. **Null**. Es la ausencia de cualquier valor. Null significa vacío. Es un valor que se asigna explícitamente para indicar "nada" o "vacío".
 
 3. **Underfined**. Indefinido. Cuando tenemos algo en el código que simplemente es declarado y no se le da ningún valor. Te has podido olvidar o has omitido poner un valor. Por defecto cuando declaras una variable JavaScript va a establecer que es igual a underfined.  
 
 Null significa que unos datos están definidos. Tenemos acceso a la variable pero está vacía. Underfined significa que el valor no ha sido aún asignado, no está vacío, literalmente no hay valor que esté aún ahí.(Será asignado más tarde). 
 
-4. **Number**. Son tipos de datos numéricos. Son inmutables, lo que significa que una vez que se crea un valor primitivo, no se puede modificar.  
+4. **Number**. Son tipos de datos numéricos. Son inmutables, lo que significa que una vez que se crea un valor, no se puede modificar. Representa tanto números enteros como números de punto flotante (decimales). JavaScript no distingue entre ellos a nivel de tipo.  
+
+Ejemplo: 15, 8,5, -10.  
 
 5. **String**. Se usa para palabras y enunciados. Son tipos de datos en cadena de caracteres.  Se encierran entre comillas simples (') o dobles (").
 Son inmutables: cualquier operación que parezca modificar una cadena en realidad crea una nueva cadena.
-Ejemplo: "Hola Mundo", 'JavaScript'.
+Ejemplo: "Hi there", 'JavaScript'.
 
-6. **Symbol**. Los símbolos son como las cadenas pero más específicos. No pueden ser cambiados, sólo puede haber uno de ellos. Es un tipo de datos inmutable. Vale para trabajar con objetos.   
+6. **Symbol**. Los símbolos son como las cadenas pero más específicos. No pueden ser cambiados, sólo puede haber uno de ellos. Es un tipo de datos inmutable. Vale para trabajar con objetos.  
+
+Ejemplo: Symbol ("id");   
 
 
 # FUNCIONES DE STRING EN JAVASCRIPT  
