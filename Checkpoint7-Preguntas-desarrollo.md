@@ -21,7 +21,11 @@ Para construir algo para Apple o Android necesitas JavaScript.
  
 
   
-![Captura de pantalla 2025-06-09 233557](https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303)
+![Captura de pantalla 2025-06-09 233557](https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303)  
+
+
+***
+
 
 Para crear una aplicación que pueda usar la cámara de un teléfono, verificar la ubicación usar el pulsómetro... antes tenías que aprender un lenguaje o idioma para cada cosa. Ahora JavaScript hace posible todo esto.  
 
@@ -108,6 +112,8 @@ Symbol ("id");
 ![Captura de pantalla 2025-06-10 203554](https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5)
 
 
+***
+
 1. Obtener Subcadenas (Extraer partes de un string):
 Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
 
@@ -142,6 +148,14 @@ trimEnd() (o trimRight()): Elimina espacios del final.
 split(separator, limit): Divide la cadena en un array de subcadenas, utilizando un separator (cadena o RegExp) como delimitador.  
 
 # CONDICIONAL EN JAVASCRIPT  
+
+
+
+![Captura de pantalla 2025-06-11 012111](https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5)  
+
+
+***
+
 
 Los condicionales son imprescindibles en cualquier lenguaje de programación. Permiten un comportamiento dinámico en las aplicaciones.
 Nos dan la capacidad de observar un par de valores o múltiples y como se relacionan entre sí para ver si son iguales entre sí o no.
