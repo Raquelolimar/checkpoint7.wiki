@@ -39,25 +39,56 @@ Son los tipos de datos más básicos y fundamentales en JavaScript. Son inmutabl
 
 1. __Booleanos__. Es un tipo de datos que sólo acepta si es verdadero o falso. Representa un valor lógico.
 Se usa comúnmente para condicionales.
-Ejemplo:  true (verdadero) o false (falso). 
+Ejemplo:  true (verdadero) o false (falso).  
+
+~~~
+if (usuarioConectado) { 
+  console.log("¡Todavía estás conectado!");
+} else {
+  console.log("La sesión ha caducado.");
+~~~
 
 2. **Null**. Es la ausencia de cualquier valor. Null significa vacío. Es un valor que se asigna explícitamente para indicar "nada" o "vacío".
 
 3. **Underfined**. Indefinido. Cuando tenemos algo en el código que simplemente es declarado y no se le da ningún valor. Te has podido olvidar o has omitido poner un valor. Por defecto cuando declaras una variable JavaScript va a establecer que es igual a underfined.  
 
+Ejemplo: 
+
+~~~
+var name= "Alba";
+   undefined ( Nos indica que el nombre Alba ha sido almacenado en la variable name.)
+~~~  
+
+No le hemos asignado ningún valor, sólo lo declaramos.
+
+
+  
+
 Null significa que unos datos están definidos. Tenemos acceso a la variable pero está vacía. Underfined significa que el valor no ha sido aún asignado, no está vacío, literalmente no hay valor que esté aún ahí.(Será asignado más tarde). 
 
 4. **Number**. Son tipos de datos numéricos. Son inmutables, lo que significa que una vez que se crea un valor, no se puede modificar. Representa tanto números enteros como números de punto flotante (decimales). JavaScript no distingue entre ellos a nivel de tipo.  
 
-Ejemplo: 15, 8,5, -10.  
+Ejemplo: 
+~~~
+number =15;
+number= 8,5;
+number= -10;
+~~~ 
 
 5. **String**. Se usa para palabras y enunciados. Son tipos de datos en cadena de caracteres.  Se encierran entre comillas simples (') o dobles (").
 Son inmutables: cualquier operación que parezca modificar una cadena en realidad crea una nueva cadena.
-Ejemplo: "Hi there", 'JavaScript'.
+Ejemplo: 
+var greeting ="Hi there";
+~~~  
+
+
 
 6. **Symbol**. Los símbolos son como las cadenas pero más específicos. No pueden ser cambiados, sólo puede haber uno de ellos. Es un tipo de datos inmutable. Vale para trabajar con objetos.  
 
-Ejemplo: Symbol ("id");   
+Ejemplo: 
+~~~
+Symbol ("id");
+~~~   
 
 
 # FUNCIONES DE STRING EN JAVASCRIPT  
@@ -95,7 +126,9 @@ trimStart() (o trimLeft()): Elimina espacios del principio.
 trimEnd() (o trimRight()): Elimina espacios del final.
 split(separator, limit): Divide la cadena en un array de subcadenas, utilizando un separator (cadena o RegExp) como delimitador.  
 
-# CONDICIONAL EN JAVASCRIPT
+# CONDICIONAL EN JAVASCRIPT  
+
+Las sentencias condicionales permiten ejecutar código específico sólo si se cumple una determinada condición.
 
 # OPERADOR TERNARIO  
 
