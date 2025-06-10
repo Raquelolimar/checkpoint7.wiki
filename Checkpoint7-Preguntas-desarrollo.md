@@ -187,7 +187,34 @@ Si el primer condiconal es falso quiero que se ejecute otra cosa.
 La sintaxis de _else_ es distinta. Cuando colocamos la sentencia if tenemos que cerrarla con paréntesis rizados {}. Cuando cerramos el código colocamos la sentencia else. Y volvemos a abrir paréntesis rizados para colocar el resto del condicional dentro.  
 
 ~~~
-if  
+if (age>=18){
+   console.log ("Puedes conducir");
+}else {
+   console.log("No puedes conducir");
+}
+~~~  
+
+Si nuestra variable de edad es 16, nos devolverá "No puedes conducir" se ignora la primera condición porque no se cumple y como no es cierta se ejecuta la segunda opción. Si la variable es 20 nos dirá que "Puedes conducir", en este caso la primera opción es verdadera por lo tanto se ignora el resto del código.  
+
+3.## ELSE IF  
+
+En este condicional tenemos que dar dos argumentos La sintaxis es parecida a _else_ aunque dentro de este condicional tenemos que poner más código.  
+
+~~~
+var age = 8;
+if (age <= 10) {
+   console.log ("Puedes comer menu infantil");
+   console.log ("Puedes conducir");
+   console.log ("No eres mayor para alquilar un coche");
+}else if (age >16 && age <25){
+} 
+~~~  
+
+Si la variable es 8, nos dará como reslutado "Puedes comer menu infantil".
+
+_Else if_ revisa el condicional de izquierda a derecha y toma en cuenta los dos argumentos, en este caso, mayor que 10 y menos que 25. Si se cumple el primer condicional(mayor que 10) mira el segundo y si ambos son ciertos, todo lo que esté dentro de las llaves {} va a continuar. Pero si el primero es verdadero (mayor que 10) pero el segundo no (menor que 25) entonces todo el enunciado va a ser falso y pasará al siguiente condicional si lo hay.
+Poe ejemplo age= 30 no nos devuelve nada porque no cumple ninguno de los condicionales. En este caso estaría bien poner otro _else if_ para ser más explícito. Siempre hay que intentar asegurarte de que lo que estés buscando sea lo que vas a encontrar. 
+
  
 # OPERADOR TERNARIO  
 
