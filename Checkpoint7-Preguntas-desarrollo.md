@@ -48,7 +48,14 @@ if (usuarioConectado) {
   console.log("La sesión ha caducado.");
 ~~~
 
-2. **Null**. Es la ausencia de cualquier valor. Null significa vacío. Es un valor que se asigna explícitamente para indicar "nada" o "vacío".
+2. **Null**. Es la ausencia de cualquier valor. Null significa vacío. Es un valor que se asigna explícitamente para indicar "nada" o "vacío".  
+
+Ejemplo:
+~~~
+100 + null;
+~~~  
+
+JavaScript ve el nulo y en vez de dar error, convierte nulo en nulo.
 
 3. **Underfined**. Indefinido. Cuando tenemos algo en el código que simplemente es declarado y no se le da ningún valor. Te has podido olvidar o has omitido poner un valor. Por defecto cuando declaras una variable JavaScript va a establecer que es igual a underfined.  
 
@@ -128,8 +135,45 @@ split(separator, limit): Divide la cadena en un array de subcadenas, utilizando 
 
 # CONDICIONAL EN JAVASCRIPT  
 
-Las sentencias condicionales permiten ejecutar código específico sólo si se cumple una determinada condición.
+Los condicionales son imprescindibles en cualquier lenguaje de programación. Permiten un comportamiento dinámico en las aplicaciones.
+Nos dan la capacidad de observar un par de valores o múltiples y como se relacionan entre sí para ver si son iguales entre sí o no.
+También puedes comprobar si los valores son del mismo tipo o no.
+En la vida real los condicionales están por todas partes. ( Si llueve, cojo paraguas. Si el semáforo está en verde, cruzo..)
+Las sentencias condicionales permiten ejecutar código específico sólo si se cumple una determinada condición. Sirven para ir tomando decisiones a lo largo de un programa.  
 
+ _If_,_else_ y _else if_ son las principales formas condicionales. Un poco distinto a estas sentencias tenemos el operador _ternario_.  
+
+1. ## SENTENCIA IF  
+
+La sintaxis para utilizar _if_ es poner entre paréntesis la condición. Y en ella tenemos dos opciones, la igualdad que escribiríamos == y la igualdad estricta ===. O la desigualdad != y la desigualdad estricta !==. También es normal utilizar código como menor que(<), mayor que (>), menor o igual (<=) o mayor o igual (>=).
+
+~~~ 
+var number = 18;
+var numberTwo = "18";
+if (number == numberTwo){
+    console.log ("Son iguales"); 
+}
+~~~  
+
+Esto nos dará "Son iguales" .
+Cuando en un condicional utilizamos la igualdad (normal) sólo nos centramos en el valor de algo.
+En este caso las dos variables tienen un valor de 18 aunque numberTwo actúe como una cadena y number no. Esto quiere decir el tipo de datos no es igual.  
+
+Lo ideal es utilizar la igualdad estricta (===), es decir, el condicional busca si las dos variables son iguales en cuanto a valor y a tipo de dato. 
+
+Igual que la igualdad, utilizamos la desigualdad. Y aquí también lo mejor es usar la desigualdad estricta (! ==).  
+
+~~~
+if (number !== numberTwo) {
+    console.log ("No son iguales");
+}
+~~~  
+
+~~~
+if (number>= 16)}
+    console.log("Puedes ir a la verbena");
+~~~
+ 
 # OPERADOR TERNARIO  
 
 # DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN  
