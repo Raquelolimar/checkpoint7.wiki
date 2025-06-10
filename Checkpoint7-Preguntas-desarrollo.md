@@ -51,6 +51,7 @@ if (usuarioConectado) {
 2. **Null**. Es la ausencia de cualquier valor. Null significa vacío. Es un valor que se asigna explícitamente para indicar "nada" o "vacío".  
 
 Ejemplo:
+
 ~~~
 100 + null;
 ~~~  
@@ -76,6 +77,7 @@ Null significa que unos datos están definidos. Tenemos acceso a la variable per
 4. **Number**. Son tipos de datos numéricos. Son inmutables, lo que significa que una vez que se crea un valor, no se puede modificar. Representa tanto números enteros como números de punto flotante (decimales). JavaScript no distingue entre ellos a nivel de tipo.  
 
 Ejemplo: 
+
 ~~~
 number =15;
 number= 8,5;
@@ -84,7 +86,9 @@ number= -10;
 
 5. **String**. Se usa para palabras y enunciados. Son tipos de datos en cadena de caracteres.  Se encierran entre comillas simples (') o dobles (").
 Son inmutables: cualquier operación que parezca modificar una cadena en realidad crea una nueva cadena.
-Ejemplo: 
+Ejemplo:
+
+~~~ 
 var greeting ="Hi there";
 ~~~  
 
@@ -93,12 +97,13 @@ var greeting ="Hi there";
 6. **Symbol**. Los símbolos son como las cadenas pero más específicos. No pueden ser cambiados, sólo puede haber uno de ellos. Es un tipo de datos inmutable. Vale para trabajar con objetos.  
 
 Ejemplo: 
+
 ~~~
 Symbol ("id");
 ~~~   
 
 
-# FUNCIONES DE STRING EN JAVASCRIPT  
+#  FUNCIONES DE STRING EN JAVASCRIPT  
 
 1. Obtener Subcadenas (Extraer partes de un string):
 Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
