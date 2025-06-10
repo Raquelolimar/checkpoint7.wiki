@@ -177,7 +177,17 @@ if (number !== numberTwo) {
 ~~~
 if (number>= 16)}
     console.log("Puedes ir a la verbena");
+}
+~~~  
+
+2. ## ELSE  
+
+La sentencia _if_ no es muy útil sin tener la capacidad de dar otra opción. _If_ la mayoría de las veces necesitará de _else_ para tener sentido.  
+Si el primer condiconal es falso quiero que se ejecute otra cosa.
+La sintaxis de _else_ es distinta. Cuando colocamos la sentencia if tenemos que cerrarla con paréntesis rizados {}. Cuando cerramos el código colocamos la sentencia else. Y volvemos a abrir paréntesis rizados para colocar el resto del condicional dentro.  
+
 ~~~
+if  
  
 # OPERADOR TERNARIO  
 
