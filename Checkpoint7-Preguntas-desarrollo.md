@@ -105,6 +105,9 @@ Symbol ("id");
 
 #  FUNCIONES DE STRING EN JAVASCRIPT  
 
+![Captura de pantalla 2025-06-10 203554](https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5)
+
+
 1. Obtener Subcadenas (Extraer partes de un string):
 Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
 
