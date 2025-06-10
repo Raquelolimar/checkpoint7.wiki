@@ -8,7 +8,11 @@ Fue creado con este fin. Una herramienta que cualquier navegador pueda entender.
 
   
   
-![Captura de pantalla 2025-06-09 230554](https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2)
+![Captura de pantalla 2025-06-09 230554](https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2)  
+
+
+***
+
 
 Un ejemplo claro es Google que ha creado su propio marco de JavaScript para su uso propio. Tomaron este lenguaje y construyeron sus propios sistemas.  
 
@@ -16,8 +20,6 @@ Un ejemplo claro es Google que ha creado su propio marco de JavaScript para su u
 
 Para construir algo para Apple o Android necesitas JavaScript.  
 
-
-***
  
 
   
@@ -262,6 +264,9 @@ Los condicionales son importantes en los programas porque utilizándolos creas u
 
  
 ![Captura de pantalla 2025-06-10 203110](https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4)
+
+
+***
 
 Las funciones en JavaScript reciben un tipo de valor y devuelven otro diferente. Este lenguaje de programación está basado en funciones y el hecho de como trabaja con ellas, las pasa de un lugar a otro, le hace diferente a otros lenguajes. Además la forma en la que trabaja con funciones hace que sea muy flexible.
 Existen varias formas de usar las funciones en JavaScript. 
