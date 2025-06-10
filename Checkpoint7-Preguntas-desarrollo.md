@@ -218,7 +218,10 @@ Poe ejemplo age= 30 no nos devuelve nada porque no cumple ninguno de los condici
  
 # OPERADOR TERNARIO  
 
-# DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN  
+# DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN 
+
+ 
+![Captura de pantalla 2025-06-10 203110](https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4)
 
 Las funciones en JavaScript reciben un tipo de valor y devuelven otro diferente. Este lenguaje de programación está basado en funciones y el hecho de como trabaja con ellas, las pasa de un lugar a otro le hace diferente a otros lenguajes. Además la forma en la que trabaja con funciones hace que sea muy flexible
 Existen varias formas de usar las funciones en JavaScript. 
