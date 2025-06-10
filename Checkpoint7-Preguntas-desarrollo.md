@@ -220,6 +220,21 @@ Poe ejemplo age= 30 no nos devuelve nada porque no cumple ninguno de los condici
 
 # DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN  
 
+Las funciones en JavaScript reciben un tipo de valor y devuelven otro diferente. Este lenguaje de programación está basado en funciones y el hecho de como trabaja con ellas, las pasa de un lugar a otro le hace diferente a otros lenguajes. Además la forma en la que trabaja con funciones hace que sea muy flexible
+Existen varias formas de usar las funciones en JavaScript. 
+La **declaración de función** o la **expresión de función**.  
+
+* Declaración de función  
+
+
+Esta es la forma normal, standar de utilizar una función.  
+La sintaxis es crear la función, ponerle un nombre y acabar con paréntesis () y luego siempre corchetes rizados {}. Dentro de ellos pondremos lo que quieres que nos devuelva esa función.  
+
+~~~
+function saludo(){
+  return "Hola";
+}
+~~~
 # PALABRA CLAVE "THIS" EN JAVASCRIPT
 
 
