@@ -43,9 +43,9 @@ Ejemplo:  true (verdadero) o false (falso).
 
 ~~~
 if (usuarioConectado) { 
-  console.log("¡Todavía estás conectado!");
+  console.log("¡Estás conectado!");
 } else {
-  console.log("La sesión ha caducado.");
+  console.log("La sesión ha terminado.");
 ~~~
 
 2. **Null**. Es la ausencia de cualquier valor. Null significa vacío. Es un valor que se asigna explícitamente para indicar "nada" o "vacío".  
@@ -72,7 +72,7 @@ No le hemos asignado ningún valor, sólo lo declaramos.
 
   
 
-Null significa que unos datos están definidos. Tenemos acceso a la variable pero está vacía. Underfined significa que el valor no ha sido aún asignado, no está vacío, literalmente no hay valor que esté aún ahí.(Será asignado más tarde). 
+Null significa que unos datos están definidos. Tenemos acceso a la variable pero está vacía. Underfined significa que el valor no ha sido aún asignado, no está vacío, literalmente no hay valor que esté aún ahí.(Lo normal es que sea asignado más tarde). 
 
 4. **Number**. Son tipos de datos numéricos. Son inmutables, lo que significa que una vez que se crea un valor, no se puede modificar. Representa tanto números enteros como números de punto flotante (decimales). JavaScript no distingue entre ellos a nivel de tipo.  
 
@@ -153,7 +153,8 @@ Las sentencias condicionales permiten ejecutar código específico sólo si se c
 
 1. ## SENTENCIA IF  
 
-La sintaxis para utilizar _if_ es poner entre paréntesis la condición. Y en ella tenemos dos opciones, la igualdad que escribiríamos == y la igualdad estricta ===. O la desigualdad != y la desigualdad estricta !==. También es normal utilizar código como menor que(<), mayor que (>), menor o igual (<=) o mayor o igual (>=).
+Es el condicional básico, ejecuta lo que le decimos si una sentencia es verdadera.
+La sintaxis para utilizar _if_ es poner entre paréntesis la condición. Y en ella tenemos diferentes opciones, la **igualdad**i que escribiríamos == y la **igualdad estricta** ===. O la **desigualdad** != y la **desigualdad estricta** !==. También es normal utilizar código como **menor que**(<), **mayor que** (>), **menor o igual** (<=) o **mayor o igual** (>=).
 
 ~~~ 
 var number = 18;
@@ -165,9 +166,9 @@ if (number == numberTwo){
 
 Esto nos dará "Son iguales" .
 Cuando en un condicional utilizamos la igualdad (normal) sólo nos centramos en el valor de algo.
-En este caso las dos variables tienen un valor de 18 aunque numberTwo actúe como una cadena y number no. Esto quiere decir el tipo de datos no es igual.  
+En este caso las dos variables tienen un valor de 18 aunque numberTwo actúe como una cadena y number como un dato numérico. Esto quiere decir el tipo de datos no es igual.  
 
-Lo ideal es utilizar la igualdad estricta (===), es decir, el condicional busca si las dos variables son iguales en cuanto a valor y a tipo de dato. 
+Lo ideal es utilizar la igualdad estricta (===), es decir, el condicional busca si las dos variables son iguales en cuanto a valor y a tipo de dato. Asi nos evitamos posibles errores.
 
 Igual que la igualdad, utilizamos la desigualdad. Y aquí también lo mejor es usar la desigualdad estricta (! ==).  
 
@@ -179,14 +180,14 @@ if (number !== numberTwo) {
 
 ~~~
 if (number>= 16)}
-    console.log("Puedes ir a la verbena");
+    console.log("Puedes ver película en el cine");
 }
 ~~~  
 
 2. ## ELSE  
 
 La sentencia _if_ no es muy útil sin tener la capacidad de dar otra opción. _If_ la mayoría de las veces necesitará de _else_ para tener sentido.  
-Si el primer condiconal es falso quiero que se ejecute otra cosa.
+Si el primer condiconal es falso quiero que se ejecute otra cosa. Esta sentencia te permite ejecutar un bloque de código si la condición es verdadera, y un bloque de código diferente si la condición es falsa.
 La sintaxis de _else_ es distinta. Cuando colocamos la sentencia if tenemos que cerrarla con paréntesis rizados {}. Cuando cerramos el código colocamos la sentencia else. Y volvemos a abrir paréntesis rizados para colocar el resto del condicional dentro.  
 
 ~~~
@@ -201,6 +202,7 @@ Si nuestra variable de edad es 16, nos devolverá "No puedes conducir" se ignora
 
 3. ## ELSE IF  
 
+Sirve para manejar múltiples condiciones, puedes encadenar varias sentencias if utilizando else if. JavaScript evaluará las condiciones en orden, y ejecutará el bloque de código de la primera condición que sea verdadera.
 En este condicional tenemos que dar dos argumentos La sintaxis es parecida a _else_ aunque dentro de este condicional tenemos que poner más código.  
 
 ~~~
@@ -218,15 +220,36 @@ Si la variable es 8, nos dará como reslutado "Puedes comer menu infantil".
 _Else if_ revisa el condicional de izquierda a derecha y toma en cuenta los dos argumentos, en este caso, mayor que 10 y menos que 25. Si se cumple el primer condicional(mayor que 10) mira el segundo y si ambos son ciertos, todo lo que esté dentro de las llaves {} va a continuar. Pero si el primero es verdadero (mayor que 10) pero el segundo no (menor que 25) entonces todo el enunciado va a ser falso y pasará al siguiente condicional si lo hay.
 Poe ejemplo age= 30 no nos devuelve nada porque no cumple ninguno de los condicionales. En este caso estaría bien poner otro _else if_ para ser más explícito. Siempre hay que intentar asegurarte de que lo que estés buscando sea lo que vas a encontrar. 
 
- 
+4. OPERADOR TERNARIO  
+
+Dentro de los condicionales también encontramos el operador ternario.  
+
 # OPERADOR TERNARIO  
+
+
+El operador ternario es una forma abreviada de escribir una sentencia _if..else_ simple en una sola línea. Es útil para asignaciones condicionales de valores o para expresiones cortas.  
+
+~~~
+var tieneDinero = true;
+var mensaje = tieneDinero ? "Puedes comprarlo." : "Necesitas ahorrar.";
+
+console.log(mensaje); 
+~~~  
+
+Este código nos dará como resultado la sentencia "Puedes comprarlo."  
+
+Los condicionales son importantes en los programas porque utilizándolos creas una lógica y es dinámica. Permites que el código reaccione de una forma determinada dependiendo de las circunstancias. 
+ 
+
+ 
+  
 
 # DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN 
 
  
 ![Captura de pantalla 2025-06-10 203110](https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4)
 
-Las funciones en JavaScript reciben un tipo de valor y devuelven otro diferente. Este lenguaje de programación está basado en funciones y el hecho de como trabaja con ellas, las pasa de un lugar a otro le hace diferente a otros lenguajes. Además la forma en la que trabaja con funciones hace que sea muy flexible
+Las funciones en JavaScript reciben un tipo de valor y devuelven otro diferente. Este lenguaje de programación está basado en funciones y el hecho de como trabaja con ellas, las pasa de un lugar a otro, le hace diferente a otros lenguajes. Además la forma en la que trabaja con funciones hace que sea muy flexible.
 Existen varias formas de usar las funciones en JavaScript. 
 La **declaración de función** o la **expresión de función**.  
 
