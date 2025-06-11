@@ -310,7 +310,7 @@ Cuando escribimos _"this"_ sabe que hace referencia al objeto del método que es
 
 ~~~
 function alert() { 
-  console.log(this.edad + ' anyos'); 
+  console.log(this.edad + ' años'); 
 }
 
 const miObjecto = {
@@ -322,8 +322,43 @@ miObjeto.alert()
 ~~~  
 
 
-Sencillamente, cuando llamas a una función usando el punto,_ this_ está implícitamente vinculado al objeto desde el que se llama a la función.
-En este ejemplo, dado que alert es llamada desde  miObjeto, la palabra clave this está vinculada a  miObjeto.  Cuando llamamos a alert con miObjeto.alert(), this.edad es 22, siendo  edad una propiedad de miObjeto.
+Sencillamente, cuando llamas a una función usando el punto (.),_ this_ está implícitamente vinculado al objeto desde el que se llama a la función.
+En este ejemplo, dado que alert es llamada desde  miObjeto, la palabra clave this está vinculada a  miObjeto.  Cuando llamamos a alert con miObjeto.alert(), this.edad es 22, siendo  edad una propiedad de miObjeto.  
+
+¿Quién llama a la función? Esa es la pregunta clave. El valor de _this_ casi siempre depende del "punto" (.) que precede a la función cuando es llamada.
+Las funciones flecha son la excepción: su _this_ es el del entorno que las envuelve, no el de cómo se llaman.  
+
+~~~
+function alert() { 
+  console.log(this.edad + ' anyos'); 
+}
+
+const miObjeto = {
+  edad: 22,
+  alert: alert,
+  anidacionObj: {
+    edad: 26,
+    alert: alert
+  }
+}
+
+miObjeto.alert(); // `this` vinculada a `miObjeto` -- 22 anyos
+miObjeto.anidacionObj.alert(); // `this` vinculada a `anidacionObj` -- 26 anyos
+~~~  
+
+![Captura de pantalla 2025-06-12 011412](https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a)  
+
+
+***  
+
+![Captura de pantalla 2025-06-12 011633](https://github.com/user-attachments/assets/ce806fd8-2ced-4bfe-899c-f03c96a79938)  
+
+
+***
+
+
+
+
 
 
   
