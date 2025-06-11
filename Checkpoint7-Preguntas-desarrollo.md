@@ -282,8 +282,22 @@ La sintaxis es crear la función, ponerle un nombre y acabar con paréntesis () 
 function saludo(){
   return "Hola";
 }
+~~~  
+
+
+# PALABRA CLAVE "THIS" EN JAVASCRIPT  
+
+Esta palabra es una herramienta muy importante en JavaSript.  Su valor no es estático; se determina dinámicamente en tiempo de ejecución, dependiendo de cómo se llama una función. Entender _this_ es crucial para dominar JavaScript, especialmente al trabajar con objetos y programación orientada a objetos. El valor de esta palabra cambia siempre según el contexto en el que aparezca. Por este motivo es tan sumamente difícil darle un significado específico.  
+
+En una función _this_ va a comportarse dependiendo de como se llame a la función. Se puede referir a lo que está haciendo esa función.  
+
+En una función normal (las más usadas) en las que se tenga la propiedad de un objeto, _"this"_ va a hacer referencia a ese objeto.  
+
 ~~~
-# PALABRA CLAVE "THIS" EN JAVASCRIPT
+const teléfono = {
+  marca: "Apple",
+  modelo: "Iphone6",
+  
 
 
 
