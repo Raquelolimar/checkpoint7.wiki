@@ -287,16 +287,45 @@ function saludo(){
 
 # PALABRA CLAVE "THIS" EN JAVASCRIPT  
 
-Esta palabra es una herramienta muy importante en JavaSript.  Su valor no es estático; se determina dinámicamente en tiempo de ejecución, dependiendo de cómo se llama una función. Entender _this_ es crucial para dominar JavaScript, especialmente al trabajar con objetos y programación orientada a objetos. El valor de esta palabra cambia siempre según el contexto en el que aparezca. Por este motivo es tan sumamente difícil darle un significado específico.  
+Esta palabra es una herramienta muy importante en JavaSript.  Su valor no es estático; se determina dinámicamente en tiempo de ejecución, dependiendo de cómo se llama una función. Entender _this_ es crucial para dominar JavaScript, especialmente al trabajar con objetos y programación orientada a objetos. El valor de esta palabra cambia siempre según el contexto en el que aparezca. Por este motivo es tan sumamente difícil darle un significado específico. Donde más se usa es dentro de objetos. 
 
 En una función _this_ va a comportarse dependiendo de como se llame a la función. Se puede referir a lo que está haciendo esa función.  
 
-En una función normal (las más usadas) en las que se tenga la propiedad de un objeto, _"this"_ va a hacer referencia a ese objeto.  
+En una función normal (las más usadas) en las que se tenga la propiedad de un objeto, _"this"_ va a hacer referencia a ese objeto. Respondería a la pregunta ¿de dónde debería obtener algún valor o dato?.
 
 ~~~
 const teléfono = {
   marca: "Apple",
   modelo: "Iphone6",
+  consultarInfo: function() {
+  console.log (`Este es un ${this.marca} ${this.modelo}`);
+  }
+}
+teléfono.consultarInfo();
+~~~  
+
+El resultado que nos daría es "Este es un Apple Iphnoe6". Aquí la etiqueta _"this"_ está dentro de _consultarInfo_ y por lo tanto es _teléfono_.
+
+Cuando escribimos _"this"_ sabe que hace referencia al objeto del método que estemos usando.  
+
+~~~
+function alert() { 
+  console.log(this.edad + ' anyos'); 
+}
+
+const miObjecto = {
+  edad: 22,
+  alert: alert
+}
+
+miObjeto.alert()
+~~~  
+
+
+Sencillamente, cuando llamas a una función usando el punto,_ this_ está implícitamente vinculado al objeto desde el que se llama a la función.
+En este ejemplo, dado que alert es llamada desde  miObjeto, la palabra clave this está vinculada a  miObjeto.  Cuando llamamos a alert con miObjeto.alert(), this.edad es 22, siendo  edad una propiedad de miObjeto.
+
+
   
 
 
