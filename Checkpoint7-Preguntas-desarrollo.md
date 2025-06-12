@@ -255,6 +255,29 @@ console.log(mensaje);
 Este código nos dará como resultado la sentencia "Puedes comprarlo."  
 
 Los condicionales son importantes en los programas porque utilizándolos creas una lógica y es dinámica. Permites que el código reaccione de una forma determinada dependiendo de las circunstancias. 
+
+~~~
+function ageKarate(age) {
+    if (age >18){
+        console.log("clase Adultos");
+        
+    }else{
+        console.log("Karate infantil")
+    }
+}
+ageKarate (15);
+~~~  
+Esto es la estructura de un condicional básico. Vamos a utilizar el operador ternario para ver como podemos realizar este código en una sola frase dentro de una variable.  
+
+~~~
+let respuesta = age > 18 ? "clase Adulto" : "Karate infantil";
+
+console.log(respuesta);
+~~~  
+
+Todo el código lo guardamos dentro de la variable y nos devuelve "karate infantil".  
+
+
  
 
  
@@ -296,12 +319,10 @@ Si tienes muchas funciones, métodos en una aplicación, llamar a __this__ va a 
 
 Sino pondríamos __this__ sólo la función genérica, buscará por toda el código y verificará si hay una función con determinado nombre y sino hay devolverá "undefined". y no funcionará. 
 
-~~~
 
 
-~~~
 Ejemplo básico de uso de this en JavaScript.
-Supongamos que tenemos un [objetos ](https://www.apinem.com/objetos-en-javascript/)con sus propiedades y el uso de this:
+~~~
 
 const person = {
     name: "Ibai",
@@ -313,8 +334,9 @@ const person = {
 
 person.greet(); 
 
-Resultado: 
 ~~~  
+
+  
 
 El resultado que nos daría es "Hola, mi nombre es Ibai y tengo 11 años".
 
@@ -342,7 +364,7 @@ Las funciones flecha son la excepción: su _this_ es el del entorno que las envu
 
 ~~~
 function alert() { 
-  console.log(this.edad + ' anyos'); 
+  console.log(this.edad + ' años'); 
 }
 
 const miObjeto = {
@@ -367,30 +389,3 @@ miObjeto.anidacionObj.alert(); // `this` vinculada a `anidacionObj` -- 26 anyos
 
 
 ***
-
-
-
-
-
-
-  
-
-
-
-
-
-  
-Ejemplo básico de uso de this en JavaScript.
-Supongamos que tenemos un [objetos ](https://www.apinem.com/objetos-en-javascript/)con sus propiedades y el uso de this:
-
-const person = {
-    name: "Juan",
-    age: 30,
-    greet() {
-        console.log(`Hola, mi nombre es ${this.name} y tengo ${this.age} años.`);
-    },
-};
-
-person.greet(); // Llamada al método
-
-// Resultado: Hola, mi nombre es Juan y tengo 30 años.
