@@ -291,20 +291,32 @@ Esta palabra es una herramienta muy importante en JavaSript.  Su valor no es est
 
 En una función _this_ va a comportarse dependiendo de como se llame a la función. Se puede referir a lo que está haciendo esa función.  
 
-En una función normal (las más usadas) en las que se tenga la propiedad de un objeto, _"this"_ va a hacer referencia a ese objeto. Respondería a la pregunta ¿de dónde debería obtener algún valor o dato?.
+En una función normal (las más usadas) en las que se tenga la propiedad de un objeto, _"this"_ va a hacer referencia a ese objeto. Respondería a la pregunta ¿de dónde debería obtener algún valor o dato?. 
+Si tienes muchas funciones, métodos en una aplicación, llamar a __this__ va a hacer que te dé exactamente el objeto que quieres. Va a buscar exactamente lo que le pides. Si después de __this__ pones punto y colocas el nombre de la función o método, así consigues saber la instancia exacta a la que se refiere.  
+
+Sino pondríamos __this__ sólo la función genérica, buscará por toda el código y verificará si hay una función con determinado nombre y sino hay devolverá "undefined". y no funcionará. 
 
 ~~~
-const teléfono = {
-  marca: "Apple",
-  modelo: "Iphone6",
-  consultarInfo: function() {
-  console.log (`Este es un ${this.marca} ${this.modelo}`);
-  }
-}
-teléfono.consultarInfo();
+
+
+~~~
+Ejemplo básico de uso de this en JavaScript.
+Supongamos que tenemos un [objetos ](https://www.apinem.com/objetos-en-javascript/)con sus propiedades y el uso de this:
+
+const person = {
+    name: "Ibai",
+    age: 11,
+    greet() {
+        console.log(`Hola, mi nombre es ${this.name} y tengo ${this.age} años.`);
+    },
+};
+
+person.greet(); 
+
+Resultado: 
 ~~~  
 
-El resultado que nos daría es "Este es un Apple Iphnoe6". Aquí la etiqueta _"this"_ está dentro de _consultarInfo_ y por lo tanto es _teléfono_.
+El resultado que nos daría es "Hola, mi nombre es Ibai y tengo 11 años".
 
 Cuando escribimos _"this"_ sabe que hace referencia al objeto del método que estemos usando.  
 
@@ -368,3 +380,17 @@ miObjeto.anidacionObj.alert(); // `this` vinculada a `anidacionObj` -- 26 anyos
 
 
   
+Ejemplo básico de uso de this en JavaScript.
+Supongamos que tenemos un [objetos ](https://www.apinem.com/objetos-en-javascript/)con sus propiedades y el uso de this:
+
+const person = {
+    name: "Juan",
+    age: 30,
+    greet() {
+        console.log(`Hola, mi nombre es ${this.name} y tengo ${this.age} años.`);
+    },
+};
+
+person.greet(); // Llamada al método
+
+// Resultado: Hola, mi nombre es Juan y tengo 30 años.
