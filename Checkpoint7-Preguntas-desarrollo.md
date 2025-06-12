@@ -233,7 +233,7 @@ if (age <= 10) {
 
 Si la variable es 8, nos dará como reslutado "Puedes comer menu infantil".
 
-_Else if_ revisa el condicional de izquierda a derecha y toma en cuenta los dos argumentos, en este caso, mayor que 10 y menos que 25. Si se cumple el primer condicional(mayor que 10) mira el segundo y si ambos son ciertos, todo lo que esté dentro de las llaves {} va a continuar. Pero si el primero es verdadero (mayor que 10) pero el segundo no (menor que 25) entonces todo el enunciado va a ser falso y pasará al siguiente condicional si lo hay.
+_Else if_ revisa el condicional de izquierda a derecha y toma en cuenta los dos argumentos, en este caso, mayor que 16 y menos que 25. Si se cumple el primer condicional(mayor que 16) mira el segundo y si ambos son ciertos, todo lo que esté dentro de las llaves {} va a continuar. Pero si el primero es verdadero (mayor que 16) pero el segundo no (menor que 25) entonces todo el enunciado va a ser falso y pasará al siguiente condicional si lo hay.
 Poe ejemplo age= 30 no nos devuelve nada porque no cumple ninguno de los condicionales. En este caso estaría bien poner otro _else if_ para ser más explícito. Siempre hay que intentar asegurarte de que lo que estés buscando sea lo que vas a encontrar. 
 
 4. ##  OPERADOR TERNARIO  
@@ -349,11 +349,34 @@ console.log(Merendola());
 ~~~  
 
 Esto nos devolverá "chuches para merendola". Que es lo que estamos buscando. 
+~~~
+var edad = 6;
+   if (edad < 10) {
+   function Merendola2() {
+     return "Bocadillos para merendola";
+   }
+}
+console.log(Merendola2());
+~~~  
+
+Esto nos va a devolver "Bocadillos para merendola".
 
 
 Pero las declaraciones de funciones no deben colocarse en bloque, (no deben estar dentro de las llaves{} como en un bloque condicional). Y es lo que hemos hecho. Generamos una función sobre la marcha y eso no es lo que se pretende que hagan las declaraciones de funciones, eso es para lo que está destinada una expresión de función.  
 
-Las expresiones de funciones son más modulares. Si necesitas algo para poder moverte o una función que necesites poder crear en cualquier punto, esa es la función para lo que se utilizan las expresiones. Mientras que una declaración de función es sólo cuando lo tienes fuera del bloque.   
+~~~
+var edad = 6;
+function Merendola2() {
+if(edad <10) {
+   return "bocadillos para merendola";
+   }
+}
+console.log(Merendola2());
+~~~  
+
+
+
+Las expresiones de funciones son más modulares. Si necesitas algo para poder moverte o una función que necesites poder crear en cualquier punto, esa es la función para lo que se utilizan las expresiones. Mientras que una declaración de función es sólo cuando lo tienes fuera del bloque. En este último ejemplo la función está fuera del bloque, fuera del condicional. Esta es la manera correcta.  
 
 # "THIS" PALABRA CLAVE EN JAVASCRIPT
 
@@ -371,15 +394,15 @@ Sino pondríamos __this__ sólo la función genérica, buscará por toda el cód
 Ejemplo básico de uso de this en JavaScript.
 ~~~
 
-const person = {
-    name: "Ibai",
-    age: 11,
-    greet() {
-        console.log(`Hola, mi nombre es ${this.name} y tengo ${this.age} años.`);
+var persona = {
+    nombre: "Ibai",
+    edad: 11,
+    saludo() {
+        console.log(`Hola, mi nombre es ${this.nombre} y tengo ${this.edad} años.`);
     },
 };
 
-person.greet(); 
+persona.saludo(); 
 
 ~~~  
 
@@ -394,37 +417,39 @@ function alert() {
   console.log(this.edad + ' años'); 
 }
 
-const miObjecto = {
+var Objeto = {
   edad: 22,
   alert: alert
 }
 
-miObjeto.alert()
+Objeto.alert();
 ~~~  
+
+Nos daría como salida : 22 años.
 
 
 Sencillamente, cuando llamas a una función usando el punto (.),_ this_ está implícitamente vinculado al objeto desde el que se llama a la función.
-En este ejemplo, dado que alert es llamada desde  miObjeto, la palabra clave this está vinculada a  miObjeto.  Cuando llamamos a alert con miObjeto.alert(), this.edad es 22, siendo  edad una propiedad de miObjeto.  
+En este ejemplo, dado que alert es llamada desde Objeto, la palabra clave this está vinculada a Objeto.  Cuando llamamos a alert con Objeto.alert(), this.edad es 22, siendo  edad una propiedad de Objeto.  
 
 ¿Quién llama a la función? Esa es la pregunta clave. El valor de _this_ casi siempre depende del "punto" (.) que precede a la función cuando es llamada.
-Las funciones flecha son la excepción: su _this_ es el del entorno que las envuelve, no el de cómo se llaman.  
+
 
 ~~~
 function alert() { 
   console.log(this.edad + ' años'); 
 }
 
-const miObjeto = {
+const Objeto = {
   edad: 22,
   alert: alert,
-  anidacionObj: {
-    edad: 26,
+  anidarObj: {
+    edad: 40,
     alert: alert
   }
 }
 
-miObjeto.alert(); // `this` vinculada a `miObjeto` -- 22 anyos
-miObjeto.anidacionObj.alert(); // `this` vinculada a `anidacionObj` -- 26 anyos
+Objeto.alert();   En este caso `this` está vinculada a "Objeto". Nos da como salida 22 años
+Objeto.anidarObj.alert();  En este otro caso `this` está vinculada a `anidarObj`. Nos da como salida 40 años
 ~~~  
 
 ![Captura de pantalla 2025-06-12 011412](https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a)  
