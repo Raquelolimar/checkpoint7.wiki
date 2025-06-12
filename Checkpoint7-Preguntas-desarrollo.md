@@ -320,17 +320,38 @@ var saludo2 = function () {
 
 Dentro de la función entre paréntesis no nombramos nada. Aquí es donde aparece la parte anónima. Al final de todo el código siempre hay que poner ;.  
 
-Tenemos las dos salidas a las dos funciones:
+Tenemos las dos salidas a las dos funciones:  
+
+~~~
 console.log(saludo());
 console.log(saludo2());
+~~~  
 
 Esto nos devuelve de la misma forma.
+~~~
 "Hola gente"
 "Hola gente de nuevo" 
+~~~  
+
 
 Esto puede ser raro porque para qué necesitamos dos formas para hacer lo mismo.  
 
-Las declaraciones de funciones no deben colocarse en bloque, (no deben estar dentro de las llaves{} como en un bloque condicional). Y es lo que hemos hecho. Generamos una función sobre la marcha y eso no es lo que se pretende que hagan las declaraciones de funciones, eso es para lo que está destinada una expresión de función.  
+Vamos a ver otro ejemplo.  
+
+~~~
+var edad = 6;
+   if (edad < 10) {
+   var Merendola = function (){
+   return "chuches para merendola";
+  };
+console.log(Merendola());
+}
+~~~  
+
+Esto nos devolverá "chuches para merendola". Que es lo que estamos buscando. 
+
+
+Pero las declaraciones de funciones no deben colocarse en bloque, (no deben estar dentro de las llaves{} como en un bloque condicional). Y es lo que hemos hecho. Generamos una función sobre la marcha y eso no es lo que se pretende que hagan las declaraciones de funciones, eso es para lo que está destinada una expresión de función.  
 
 Las expresiones de funciones son más modulares. Si necesitas algo para poder moverte o una función que necesites poder crear en cualquier punto, esa es la función para lo que se utilizan las expresiones. Mientras que una declaración de función es sólo cuando lo tienes fuera del bloque.   
 
