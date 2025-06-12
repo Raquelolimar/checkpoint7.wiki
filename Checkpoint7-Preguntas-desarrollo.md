@@ -236,14 +236,14 @@ Si la variable es 8, nos dará como reslutado "Puedes comer menu infantil".
 _Else if_ revisa el condicional de izquierda a derecha y toma en cuenta los dos argumentos, en este caso, mayor que 10 y menos que 25. Si se cumple el primer condicional(mayor que 10) mira el segundo y si ambos son ciertos, todo lo que esté dentro de las llaves {} va a continuar. Pero si el primero es verdadero (mayor que 10) pero el segundo no (menor que 25) entonces todo el enunciado va a ser falso y pasará al siguiente condicional si lo hay.
 Poe ejemplo age= 30 no nos devuelve nada porque no cumple ninguno de los condicionales. En este caso estaría bien poner otro _else if_ para ser más explícito. Siempre hay que intentar asegurarte de que lo que estés buscando sea lo que vas a encontrar. 
 
-4. OPERADOR TERNARIO  
+4. ##  OPERADOR TERNARIO  
 
 Dentro de los condicionales también encontramos el operador ternario.  
 
 # OPERADOR TERNARIO  
 
 
-El operador ternario es una forma abreviada de escribir una sentencia _if..else_ simple en una sola línea. Es útil para asignaciones condicionales de valores o para expresiones cortas.  
+El operador ternario es una forma abreviada de escribir una sentencia _if..else_ simple en una sola línea. Es útil para asignaciones condicionales de valores o para expresiones cortas. Sólo se pueden poner dos sentencias. Si tenemos más condiciones es mejor usar los condicionales simples.  
 
 ~~~
 var tieneDinero = true;
@@ -303,14 +303,40 @@ La sintaxis es crear la función, ponerle un nombre y acabar con paréntesis () 
 
 ~~~
 function saludo(){
-  return "Hola";
+  return "Hola gente";
 }
 ~~~  
 
+* Expresión de función  
 
-# PALABRA CLAVE "THIS" EN JAVASCRIPT  
+También llamadas funciones anónimas o funciones anónimas con nombres. El flujo de desarrollo es un poco diferente y hay diferencias entre las funciones de declaración y las funciones de expresión.
+Una expresión de función es una función que se almacena dentro de una variable.  
 
-Esta palabra es una herramienta muy importante en JavaSript.  Su valor no es estático; se determina dinámicamente en tiempo de ejecución, dependiendo de cómo se llama una función. Entender _this_ es crucial para dominar JavaScript, especialmente al trabajar con objetos y programación orientada a objetos. El valor de esta palabra cambia siempre según el contexto en el que aparezca. Por este motivo es tan sumamente difícil darle un significado específico. Donde más se usa es dentro de objetos. 
+~~~
+var saludo2 = function () {
+   return "Hola gente de nuevo";
+};
+~~~  
+
+Dentro de la función entre paréntesis no nombramos nada. Aquí es donde aparece la parte anónima. Al final de todo el código siempre hay que poner ;.  
+
+Tenemos las dos salidas a las dos funciones:
+console.log(saludo());
+console.log(saludo2());
+
+Esto nos devuelve de la misma forma.
+"Hola gente"
+"Hola gente de nuevo" 
+
+Esto puede ser raro porque para qué necesitamos dos formas para hacer lo mismo.  
+
+Las declaraciones de funciones no deben colocarse en bloque, (no deben estar dentro de las llaves{} como en un bloque condicional). Y es lo que hemos hecho. Generamos una función sobre la marcha y eso no es lo que se pretende que hagan las declaraciones de funciones, eso es para lo que está destinada una expresión de función.  
+
+Las expresiones de funciones son más modulares. Si necesitas algo para poder moverte o una función que necesites poder crear en cualquier punto, esa es la función para lo que se utilizan las expresiones. Mientras que una declaración de función es sólo cuando lo tienes fuera del bloque.   
+
+# "THIS" PALABRA CLAVE EN JAVASCRIPT
+
+S de cómo se llama una función. Entender _this_ es crucial para dominar JavaScript, especialmente al trabajar con objetos y programación orientada a objetos. El valor de esta palabra cambia siempre según el contexto en el que aparezca. Por este motivo es tan sumamente difícil darle un significado específico. Donde más se usa es dentro de objetos. 
 
 En una función _this_ va a comportarse dependiendo de como se llame a la función. Se puede referir a lo que está haciendo esa función.  
 
