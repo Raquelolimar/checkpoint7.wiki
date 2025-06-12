@@ -119,7 +119,17 @@ Symbol ("id");
 
 Una función te permite poner comportamiento en el código. No podemos crear las funciones, están creadas en la librería básica de JavaScript. Así que simplemente tenemos que llamarlas. (Aunque también se pueden crear funciones propias).  
 
-Las funciones nos permite realizar una tarea una y otra vez, sin tener que repetir el código todo el rato.
+Las funciones nos permite realizar una tarea una y otra vez, sin tener que repetir el código todo el rato.  
+
+chartAT. Esta función trabaja con el index de la cadena. Al llamar a charAt y pasar un argumento queremos cualquier letra que esté en ese index.  
+
+~~~
+str.chartAt (2);
+~~~  
+
+Siempre tendremos en cuenta que en programación todos los índices empiezan en cero. El primer elemento siempre es cero.  
+
+Función concat es una abreviatura de concatenar. No cambia el string, sólo cambia el valor. Sirve para conectar dos frases, palabras..  
 1. Obtener Subcadenas (Extraer partes de un string):
 Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
 
