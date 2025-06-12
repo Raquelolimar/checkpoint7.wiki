@@ -116,14 +116,25 @@ Symbol ("id");
 
 ***
 
+
+Una función te permite poner comportamiento en el código. No podemos crear las funciones, están creadas en la librería básica de JavaScript. Así que simplemente tenemos que llamarlas. (Aunque también se pueden crear funciones propias).  
+
+Las funciones nos permite realizar una tarea una y otra vez, sin tener que repetir el código todo el rato.
 1. Obtener Subcadenas (Extraer partes de un string):
 Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
+
+const fraseCompleta = "JavaScript es divertido.";
+const palabra = fraseCompleta.substring(0, 10); // Extrae "JavaScript"
+console.log(palabra); // Salida: JavaScript
+
+const ultimasPalabras = fraseCompleta.slice(-9); // Extrae "divertido."
+console.log(ultimasPalabras); // Salida: divertido
 
 substring(startIndex, endIndex): Extrae caracteres desde startIndex hasta endIndex - 1. No acepta índices negativos.
 slice(startIndex, endIndex): Similar a substring, pero acepta índices negativos (cuenta desde el final de la cadena).
 substr(startIndex, length) (Obsoleto/Desaconsejado): Extrae length caracteres a partir de startIndex. No se recomienda su uso en código nuevo.  
 
-2.Búsqueda y Reemplazo de Caracteres o Patrones:
+2.Búsqueda y Reemplazo de Caracteres:
 Esta funcionalidad permite encontrar la posición de un carácter o una subcadena, verificar si una cadena contiene otra, o reemplazar partes de una cadena por otras.
 
 Métodos principales:
@@ -137,6 +148,16 @@ replace(pattern, replacement): Reemplaza la primera ocurrencia de un patrón (pu
 replaceAll(pattern, replacement): Reemplaza todas las ocurrencias de un patrón por replacement. (Más reciente, no disponible en IE).
 match(regexp): Busca un patrón (expresión regular) y devuelve un array con los resultados o null.  
 
+const texto = "El Sol brilla hoy.";
+const indiceSol = texto.indexOf("Sol"); // Encuentra la posición de "Sol" (3)
+console.log(indiceSol); // Salida: 3
+
+const contieneLuna = texto.includes("Luna"); // Verifica si contiene "Luna" (false)
+console.log(contieneLuna); // Salida: false
+
+const empiezaConEl = texto.startsWith("El"); // Verifica si empieza con "El" (true)
+console.log(empiezaConEl); // Salida: true  
+
 3. Modificación de la Cadena (Mayúsculas/Minúsculas, Recorte, División):
 Aquí se agrupan las operaciones que transforman la cadena completa o la dividen en partes, como cambiar el caso de las letras, eliminar espacios en blanco o convertirla en un array.
 
@@ -148,6 +169,16 @@ trim(): Elimina los espacios en blanco (espacios, tabulaciones, saltos de línea
 trimStart() (o trimLeft()): Elimina espacios del principio.
 trimEnd() (o trimRight()): Elimina espacios del final.
 split(separator, limit): Divide la cadena en un array de subcadenas, utilizando un separator (cadena o RegExp) como delimitador.  
+
+const nombreDesordenado = "   aNa MaRtÍnEz   ";
+const nombreMayusculas = nombreDesordenado.toUpperCase(); // Convierte a mayúsculas
+console.log(nombreMayusculas); // Salida:    ANA MARTÍNEZ
+
+const nombreLimpio = nombreDesordenado.trim(); // Elimina espacios al inicio y final
+console.log(nombreLimpio); // Salida: aNa MaRtÍnEz
+
+const partes = "manzana,pera,uva".split(","); // Divide la cadena por comas
+console.log(partes); // Salida: ["manzana", "pera", "uva"] 
 
 # CONDICIONAL EN JAVASCRIPT  
 
@@ -412,6 +443,16 @@ El resultado que nos daría es "Hola, mi nombre es Ibai y tengo 11 años".
 
 Cuando escribimos _"this"_ sabe que hace referencia al objeto del método que estemos usando.  
 
+Definimos al objeto persona. Tiene tres propiedades "nombre" que es una cadena "Ibai", "edad" que es un número con valor 11 y "saludo" que es la función que va a usar _"this"_. 
+
+Uso de _this_ en el método saludo:
+En saludo usamos _this_ para acceder a las propiedades del objeto.
+_this.nombre_ nos lleva a la propiedad nombre del objeto (persona)
+_this.edad_ nos lleva a la propiedad edad del objeto (persona).
+Si llamamos al método saludo: persona.saludo(); el valor de _this_ dentro del método se refiere al objeto que lo invoca, en este caso, persona.  
+
+El resultado como ya hemos dicho es "Hola, mi nombre es Ibai y tengo 11 años".
+
 ~~~
 function alert() { 
   console.log(this.edad + ' años'); 
@@ -448,8 +489,8 @@ const Objeto = {
   }
 }
 
-Objeto.alert();   En este caso `this` está vinculada a "Objeto". Nos da como salida 22 años
-Objeto.anidarObj.alert();  En este otro caso `this` está vinculada a `anidarObj`. Nos da como salida 40 años
+Objeto.alert();   En este caso _`this`_ está vinculada a "Objeto". Nos da como salida 22 años
+Objeto.anidarObj.alert();  En este otro caso _`this`_ está vinculada a `anidarObj`. Nos da como salida 40 años
 ~~~  
 
 ![Captura de pantalla 2025-06-12 011412](https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a)  
