@@ -119,17 +119,62 @@ Symbol ("id");
 
 Una función te permite poner comportamiento en el código. No podemos crear las funciones, están creadas en la librería básica de JavaScript. Así que simplemente tenemos que llamarlas. (Aunque también se pueden crear funciones propias).  
 
-Las funciones nos permite realizar una tarea una y otra vez, sin tener que repetir el código todo el rato.  
+Las funciones nos permite realizar una tarea una y otra vez, sin tener que repetir el código todo el rato. 
 
-chartAT. Esta función trabaja con el index de la cadena. Al llamar a charAt y pasar un argumento queremos cualquier letra que esté en ese index.  
+Lo primero no es crear una función, sino llamar a un atributo y luego incluiremos nuestras funciones.  
 
 ~~~
-str.chartAt (2);
+var str = "Estamos aprendiendo JavaScript"; 
+~~~  
+
+1. Funciones que buscan valores o encuentran un índice de un carácter.  
+
+
+> **charAT**. Esta función trabaja con el index de la cadena. Al llamar a charAt y pasar un argumento queremos cualquier letra que esté en ese index.  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.chartAt (2);  // nos devuelve "s" que es la letra que está en el índice 2.
 ~~~  
 
 Siempre tendremos en cuenta que en programación todos los índices empiezan en cero. El primer elemento siempre es cero.  
 
-Función concat es una abreviatura de concatenar. No cambia el string, sólo cambia el valor. Sirve para conectar dos frases, palabras..  
+~~~
+str.charAt (350);
+""
+~~~
+
+Si llamas a un índice que no existe en nuestra cadena(200) nos devuelve una cadena vacía. Esto es bueno pero también puede confundir. A veces es mejor que te den error. Pero lo que nos dice es que no encontró nada en ese índice.
+
+> **concat** es una función que es una abreviatura de concatenar. No cambia la cadena , sólo cambia el valor. Sirve para conectar dos frases, palabras.  
+
+~~~
+str.concat (" y vamos poco a poco"); // nos devuelve "Estamos aprendiendo JavaScript y vamos poco a poco"
+~~~  
+
+Combina lo que le hemos pasado como argumento a concat y lo pone al final de la primera cadena.  
+
+**concat** no cambia la cadena original, simplemente cambiamos el valor. Para conectar las dos frases permanentemente tendríamos que crear una nueva cadena.  
+
+> **Includes**. Sirve para ver si algún valor está incluido en la cadena (string). Es una función muy sencilla, puedes pasar cualquier cosa y si está en la cadena original nos dará "true" y si no lo encuentra dará "false".  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.includes ("JavaScript"); // Nos devolverá true.
+str.includes("hola"); // Nos dará false.
+~~~  
+
+> **startWith** En vez de buscar por toda la cadena sólo va al principio. Si lo encuentra "true" si no "false".  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.startWith("aprendiendo");  // Nos devuelve false.
+~~~  
+
+
+> **endsWhith** Busca la última palabra de la cadena, o cualquier elemento. No sólo revisa palabras, también carácter por carácter o si quieres saber si algo termina en ;.  
+
+
 1. Obtener Subcadenas (Extraer partes de un string):
 Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
 
