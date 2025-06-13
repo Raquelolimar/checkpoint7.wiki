@@ -8,7 +8,7 @@ Fue creado con este fin. Una herramienta que cualquier navegador pueda entender.
 
   
   
-![Captura de pantalla 2025-06-09 230554](https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2 100px)
+![Captura de pantalla 2025-06-09 230554](https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2)
 
 
 ***
@@ -23,7 +23,7 @@ Para construir algo para Apple o Android necesitas JavaScript.
  
 
   
-![Captura de pantalla 2025-06-09 233557](https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303 200px)  
+![Captura de pantalla 2025-06-09 233557](https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303) with: 100px  
 
 
 ***
