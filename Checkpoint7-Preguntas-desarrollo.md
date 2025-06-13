@@ -172,7 +172,15 @@ str.startWith("aprendiendo");  // Nos devuelve false.
 ~~~  
 
 
-> **endsWhith** Busca la última palabra de la cadena, o cualquier elemento. No sólo revisa palabras, también carácter por carácter o si quieres saber si algo termina en ;.  
+> **endsWith** Busca la última palabra de la cadena, o cualquier elemento. No sólo revisa palabras, también carácter por carácter o si quieres saber si algo termina en ; .  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.endsWith("t"); // Nos devuelve true.
+str.endsWith ("JavaScript"); // También es true.
+~~~  
+
+
 
 
 1. Obtener Subcadenas (Extraer partes de un string):
