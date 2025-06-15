@@ -119,7 +119,9 @@ Symbol ("id");
 
 Una función te permite poner comportamiento en el código. No podemos crear las funciones, están creadas en la librería básica de JavaScript. Así que simplemente tenemos que llamarlas. (Aunque también se pueden crear funciones propias).  
 
-Las funciones nos permite realizar una tarea una y otra vez, sin tener que repetir el código todo el rato. 
+Las funciones nos permite realizar una tarea una y otra vez, sin tener que repetir el código todo el rato.  
+
+Con la forma en que funcionan las variables en JavaScript, cuando se pasan a funciones simplemente pasan un valor porque es difícil que cuando tienes una variable original quieras cambiarla. Sólo cambiaría si añadimos (lo que nos da con las funciones) a una nueva variable o podríamos conectarlo a otra función. 
 
 Lo primero no es crear una función, sino llamar a un atributo y luego incluiremos nuestras funciones.  
 
@@ -180,22 +182,30 @@ str.endsWith("t"); // Nos devuelve true.
 str.endsWith ("JavaScript"); // También es true.
 ~~~  
 
+> **repeat** . Como argumento puedo pasar las veces que quiera repetir una cadena. Lo repite las veces que le digas y lo incluye todo en una sola cadena. No altera la cadena original. Sólo devuelve un valor. Es difícil que quieras cambiar la variable original. Si quieres hacerlo deberías crear una nueva variable.  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.repeat(2);
+console.log(str.repeat(")); // Nos devuelve dos veces la misma cadena. "Estamos aprendiendo JavaScriptEstamos aprendiendo JavaScript".
+~~~
+
+   
+
+
+
+2. Expresiones regulares.  
+
+Es un sistema de comparación de patrones. Está disponible en todos los lenguajes de programación.
+ 
+
 
 
 
 1. Obtener Subcadenas (Extraer partes de un string):
 Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
 
-const fraseCompleta = "JavaScript es divertido.";
-const palabra = fraseCompleta.substring(0, 10); // Extrae "JavaScript"
-console.log(palabra); // Salida: JavaScript
-
-const ultimasPalabras = fraseCompleta.slice(-9); // Extrae "divertido."
-console.log(ultimasPalabras); // Salida: divertido
-
-substring(startIndex, endIndex): Extrae caracteres desde startIndex hasta endIndex - 1. No acepta índices negativos.
-slice(startIndex, endIndex): Similar a substring, pero acepta índices negativos (cuenta desde el final de la cadena).
-substr(startIndex, length) (Obsoleto/Desaconsejado): Extrae length caracteres a partir de startIndex. No se recomienda su uso en código nuevo.  
+  
 
 2.Búsqueda y Reemplazo de Caracteres:
 Esta funcionalidad permite encontrar la posición de un carácter o una subcadena, verificar si una cadena contiene otra, o reemplazar partes de una cadena por otras.
