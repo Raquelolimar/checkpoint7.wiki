@@ -132,26 +132,31 @@ var str = "Estamos aprendiendo JavaScript";
 1. Funciones que buscan valores o encuentran un índice de un carácter.  
 
 
-> **charAT**. Esta función trabaja con el index de la cadena. Al llamar a charAt y pasar un argumento queremos cualquier letra que esté en ese index.  
+> **charAT**. Esta función trabaja con el índex de la cadena. Al llamar a charAt y pasar un argumento queremos cualquier letra que esté en ese índex.  
 
 ~~~
 var str = "Estamos aprendiendo JavaScript";
-str.chartAt (2);  // nos devuelve "s" que es la letra que está en el índice 2.
+str.charAt (2); 
+console.log(str.charAt (2)); // nos devuelve "t" que es la letra que está en el índice 2.
 ~~~  
 
 Siempre tendremos en cuenta que en programación todos los índices empiezan en cero. El primer elemento siempre es cero.  
 
 ~~~
-str.charAt (350);
+var str = "Estamos aprendiendo JavaScript";
+str.charAt(350);
+console.log(str.charAt (350)); // No devuelve nada.
 ""
 ~~~
 
-Si llamas a un índice que no existe en nuestra cadena(200) nos devuelve una cadena vacía. Esto es bueno pero también puede confundir. A veces es mejor que te den error. Pero lo que nos dice es que no encontró nada en ese índice.
+Si llamas a un índice que no existe en nuestra cadena(350) nos devuelve una cadena vacía. Esto es bueno pero también puede confundir. A veces es mejor que te den error. Pero lo que nos dice es que no encontró nada en ese índice.
 
 > **concat** es una función que es una abreviatura de concatenar. No cambia la cadena , sólo cambia el valor. Sirve para conectar dos frases, palabras.  
 
 ~~~
-str.concat (" y vamos poco a poco"); // nos devuelve "Estamos aprendiendo JavaScript y vamos poco a poco"
+var str = "Estamos aprendiendo JavaScript";
+str.concat (" y vamos poco a poco");
+console.log(str.concat(" y vamos poco a poco")); // Nos devuelve "Estamos aprendiendo JavaScript y vamos poco a poco"
 ~~~  
 
 Combina lo que le hemos pasado como argumento a concat y lo pone al final de la primera cadena.  
@@ -162,15 +167,17 @@ Combina lo que le hemos pasado como argumento a concat y lo pone al final de la 
 
 ~~~
 var str = "Estamos aprendiendo JavaScript";
-str.includes ("JavaScript"); // Nos devolverá true.
+str.includes ("JavaScript");
+console.log(str.includes ("JavaScript")); // Nos devolverá true.
 str.includes("hola"); // Nos dará false.
 ~~~  
 
-> **startWith** En vez de buscar por toda la cadena sólo va al principio. Si lo encuentra "true" si no "false".  
+> **startsWith** En vez de buscar por toda la cadena sólo va al principio. Si lo encuentra "true" si no "false".  
 
 ~~~
 var str = "Estamos aprendiendo JavaScript";
-str.startWith("aprendiendo");  // Nos devuelve false.
+str.startsWith("aprendiendo");  
+console.log(str.startsWith("aprendiendo")); // Nos devuelve false.
 ~~~  
 
 
@@ -178,8 +185,10 @@ str.startWith("aprendiendo");  // Nos devuelve false.
 
 ~~~
 var str = "Estamos aprendiendo JavaScript";
-str.endsWith("t"); // Nos devuelve true.
-str.endsWith ("JavaScript"); // También es true.
+str.endsWith("t");
+console.log(str.endsWith("t")); // Nos devuelve true.
+str.endsWith ("JavaScript"); 
+console.log(str.endsWith("JavaScript"); // También es true.
 ~~~  
 
 > **repeat** . Como argumento puedo pasar las veces que quiera repetir una cadena. Lo repite las veces que le digas y lo incluye todo en una sola cadena. No altera la cadena original. Sólo devuelve un valor. Es difícil que quieras cambiar la variable original. Si quieres hacerlo deberías crear una nueva variable.  
@@ -193,7 +202,7 @@ console.log(str.repeat(")); // Nos devuelve dos veces la misma cadena. "Estamos 
 
 
    
-2. Expresiones regulares.  
+2. Expresiones regulares para encontrar patrones en datos basados en cadenas. Permiten encontrar la posición de un carácter o verficar si una caden contiene otra o reemplazar parte de una cadena por otra.
 
 Es un sistema de comparación de patrones. Está disponible en todos los lenguajes de programación.  
 
@@ -203,8 +212,59 @@ Es un sistema de comparación de patrones. Está disponible en todos los lenguaj
 
 ~~~
 var str = "Estamos aprendiendo JavaScript";
-str,replace("aprendiendo", "jugando");
+str.replace("aprendiendo", "jugando");
+console.log(str.replace("aprendiendo", "jugando")) // Nos daría "Estamos jugando JavaScript".
 ~~~  
+
+> **search**. Búsqueda. Lo que hace es mirar, buscar y cuando encuentra un patrón que coincide nos devuelve el índice en el que esté.  
+
+~~~
+var nuevaCadena = "El mar está precioso pero el mar es peligroso";
+str.search("p");
+console.log(str.search("p")); // Esto nos devuelve 9. Donde encuentra "p".
+~~~
+   
+
+> **indexOf**. Le tienes que dar un argumento para que lo busque, busca en toda la cadena y una vez que encuentra lo que estamos buscando nos da su índice, si hay dos palabras o letras o atributos iguales siempre nos va a dar el índice del primero que encuentre.  
+
+~~~
+var nuevaCadena = "El mar está precioso pero el mar es peligroso";
+str.indexOf("mar");
+console.log(str.indexOf("mar")); // Nos devuelve 3 que es el índice donde se encuentra la palabra mar.
+~~~ 
+
+
+> **lastIndexOf**. También tienes que darle un dato. Pasa por toda la cadena y devuelve lo último que encuentra (si hay tres palabras iguales, nos dará el índice de la última)  
+
+~~~
+var nuevaCadena = "El mar está precioso pero el mar es peligroso";
+str.lastIndexOf("mar");
+console.log(str.lastIndexOf("mar")); // Nos devuelve 29 que es el índice del último mar que encuentra.
+~~~  
+
+3. Funciones de segmentación y como encadenar funciones. Transforman la cadena completa o la dividen en partes. Cambian las letras o eliminan espacios en blanco.
+
+  
+
+> **slice**. Es una función de división. Le tienes que dar un elemento y cuando lo encuentra nos dará el resto de la cadena a la derecha del índice que le hemos dado. También puede usar negativos para encontrar por ejemplo los últimos dígitos de algo. También sirve para agarrar un trozo de la cadena (pasas dos argumentos o dos índices para coger exactamente lo que quieres de la cadena. 
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.slice(9); // Nos daría "aprendiendo JavaScript".
+str.slice(-11); // Nos daría "JavaScript".
+str.slice(10,20); // Nos devuelve "aprendiendo".(Del índice 10 al 20 lo que esté en la cadena).  
+~~~  
+
+> **Trim**. Es una función muy útil y beneficiosa para limpiar datos, elementos, espacios en blanco.. Se puede encadenar con otras funciones.  
+
+~~~
+var nuevaCadena ="   Hola   ";
+nuevaCadena.Trim(); // Nos devolverá "Hola" sin espacios vacíos.
+~~~  
+
+> **toUpperCase**. Convierte todos los valores de la cadena en mayúsculas.  
+
+> **toLoweCase**. Convierte todos los valores de la cadena en minúsculas.
 
 
     
@@ -221,48 +281,10 @@ Esta categoría se refiere a la capacidad de extraer una porción específica de
 2.Búsqueda y Reemplazo de Caracteres:
 Esta funcionalidad permite encontrar la posición de un carácter o una subcadena, verificar si una cadena contiene otra, o reemplazar partes de una cadena por otras.
 
-Métodos principales:
-
-indexOf(searchValue, fromIndex): Retorna el índice de la primera ocurrencia de searchValue. Retorna -1 si no lo encuentra.
-lastIndexOf(searchValue, fromIndex): Retorna el índice de la última ocurrencia de searchValue.
-includes(searchValue, fromIndex): Retorna true si la cadena contiene searchValue, false en caso contrario.
-startsWith(searchValue, fromIndex): Retorna true si la cadena comienza con searchValue.
-endsWith(searchValue, length): Retorna true si la cadena termina con searchValue.
-replace(pattern, replacement): Reemplaza la primera ocurrencia de un patrón (puede ser una cadena o una expresión regular) por replacement.
-replaceAll(pattern, replacement): Reemplaza todas las ocurrencias de un patrón por replacement. (Más reciente, no disponible en IE).
-match(regexp): Busca un patrón (expresión regular) y devuelve un array con los resultados o null.  
-
-const texto = "El Sol brilla hoy.";
-const indiceSol = texto.indexOf("Sol"); // Encuentra la posición de "Sol" (3)
-console.log(indiceSol); // Salida: 3
-
-const contieneLuna = texto.includes("Luna"); // Verifica si contiene "Luna" (false)
-console.log(contieneLuna); // Salida: false
-
-const empiezaConEl = texto.startsWith("El"); // Verifica si empieza con "El" (true)
-console.log(empiezaConEl); // Salida: true  
-
 3. Modificación de la Cadena (Mayúsculas/Minúsculas, Recorte, División):
 Aquí se agrupan las operaciones que transforman la cadena completa o la dividen en partes, como cambiar el caso de las letras, eliminar espacios en blanco o convertirla en un array.
 
-Métodos principales:
 
-toUpperCase(): Convierte toda la cadena a mayúsculas.
-toLowerCase(): Convierte toda la cadena a minúsculas.
-trim(): Elimina los espacios en blanco (espacios, tabulaciones, saltos de línea) del principio y el final de la cadena.
-trimStart() (o trimLeft()): Elimina espacios del principio.
-trimEnd() (o trimRight()): Elimina espacios del final.
-split(separator, limit): Divide la cadena en un array de subcadenas, utilizando un separator (cadena o RegExp) como delimitador.  
-
-const nombreDesordenado = "   aNa MaRtÍnEz   ";
-const nombreMayusculas = nombreDesordenado.toUpperCase(); // Convierte a mayúsculas
-console.log(nombreMayusculas); // Salida:    ANA MARTÍNEZ
-
-const nombreLimpio = nombreDesordenado.trim(); // Elimina espacios al inicio y final
-console.log(nombreLimpio); // Salida: aNa MaRtÍnEz
-
-const partes = "manzana,pera,uva".split(","); // Divide la cadena por comas
-console.log(partes); // Salida: ["manzana", "pera", "uva"] 
 
 # CONDICIONAL EN JAVASCRIPT  
 
