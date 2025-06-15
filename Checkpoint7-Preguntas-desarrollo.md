@@ -188,15 +188,16 @@ str.endsWith ("JavaScript"); // También es true.
 var str = "Estamos aprendiendo JavaScript";
 str.repeat(2);
 console.log(str.repeat(")); // Nos devuelve dos veces la misma cadena. "Estamos aprendiendo JavaScriptEstamos aprendiendo JavaScript".
-~~~
+~~~  
+
+
 
    
-
-
-
 2. Expresiones regulares.  
 
-Es un sistema de comparación de patrones. Está disponible en todos los lenguajes de programación.
+Es un sistema de comparación de patrones. Está disponible en todos los lenguajes de programación.  
+
+> **str.match** . Es una función de coincidencia. Tomará una expresión regular y nos dirá si es una coincidencia. La capacidad de usar esto es para ver si algo contra lo que quieres verificar es una coincidencia o no. Se usa por ejemplo para validar formularios
  
 
 
