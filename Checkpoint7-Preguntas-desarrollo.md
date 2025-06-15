@@ -197,7 +197,17 @@ console.log(str.repeat(")); // Nos devuelve dos veces la misma cadena. "Estamos 
 
 Es un sistema de comparación de patrones. Está disponible en todos los lenguajes de programación.  
 
-> **str.match** . Es una función de coincidencia. Tomará una expresión regular y nos dirá si es una coincidencia. La capacidad de usar esto es para ver si algo contra lo que quieres verificar es una coincidencia o no. Se usa por ejemplo para validar formularios
+> **str.match** . Es una función de coincidencia. Tomará una expresión regular y nos dirá si es una coincidencia. La capacidad de usar esto es para ver si algo contra lo que quieres verificar es una coincidencia o no. Se usa por ejemplo para validar formularios. Cuando tienen que poner un correo electrónico y tienes que asegurarte de que se escribe correctamente coincidiendo lo que ponen con un patrón de lo que es un correo electrónico. Si lo que escribe la gente sigue los patrones de un correo electrónico sería una coincidencia y el correo electrónico seguiría adelante. Sino tendfrías que poner un correo válido.  
+
+> **replace**. Reemplaza algo para que no se repita. Tienes que darle dos argumentos, el primero es lo que está buscando y el segundo separado por una coma es lo que quiero reemplazar. Puedes pasar una expresión regular como primer argumento porque hay veces en las que no sabes lo que estas buscando.  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str,replace("aprendiendo", "jugando");
+~~~  
+
+
+    
  
 
 
