@@ -25,7 +25,7 @@ Para construir algo para Apple o Android necesitas JavaScript.
 
   
 ![Captura de pantalla 2025-06-09 233557](https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303)
-<img src="https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303" "alt="Ejemplo de Captura de Pantalla" width="700">
+<img src="https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303" alt="Ejemplo de Captura de Pantalla" width="700">
 
 
 ***
