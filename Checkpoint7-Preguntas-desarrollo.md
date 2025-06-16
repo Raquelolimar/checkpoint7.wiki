@@ -1,7 +1,7 @@
 # DIFERENCIAS JAVASCRIPT Y OTROS LENGUAJES DE PROGRAMACIÓN  
 
 ![Captura de pantalla 2025-06-16 151744](https://github.com/user-attachments/assets/6ba011f5-a836-4f17-9de0-74b42cf6774f)  
-
+<img src= "https://github.com/user-attachments/assets/6ba011f5-a836-4f17-9de0-74b42cf6774f" alt = "Ejemplo Captura de pantalla" width= "500">
 
 ***
 
@@ -121,6 +121,7 @@ Symbol ("id");
 
 
 ![Captura de pantalla 2025-06-16 151507](https://github.com/user-attachments/assets/0b34ee12-246b-4587-a58f-2fb037f79234)
+<img src = "https://github.com/user-attachments/assets/0b34ee12-246b-4587-a58f-2fb037f79234" alt = "Ejemplo Captura de pantalla" width= "500">
 
 
 ***
@@ -321,7 +322,7 @@ console.log(str.toLowerCase("Estamos aprendiendo JavaScript")); // Nos devuelve 
 
  
 
-<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="700">  
+<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="600">  
 
 
 ***
@@ -461,8 +462,9 @@ Todo el código lo guardamos dentro de la variable y nos devuelve "karate infant
 # DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN 
 
  
+![Captura de pantalla 2025-06-10 203531](https://github.com/user-attachments/assets/5ce9a0b2-d0cc-45de-b6c1-6d9e458c19f0)
 
-<img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" width="700">
+<img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" width="500">
 
 ***
 
