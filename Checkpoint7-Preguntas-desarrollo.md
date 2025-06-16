@@ -449,6 +449,9 @@ console.log(respuesta);
 
 Todo el código lo guardamos dentro de la variable y nos devuelve "karate infantil".  
 
+![Captura de pantalla 2025-06-13 012120](https://github.com/user-attachments/assets/9560d57e-a3db-4ea0-84cd-42b3df7d4ba2)
+<img src= "https://github.com/user-attachments/assets/9560d57e-a3db-4ea0-84cd-42b3df7d4ba2" alt = "Ejemplo Captura de pantalla" width = "300">
+
 
  
 
