@@ -139,7 +139,7 @@ Lo primero no es crear una función, sino llamar a un atributo y luego incluirem
 var str = "Estamos aprendiendo JavaScript"; 
 ~~~  
 
-1. Funciones que buscan valores o encuentran un índice de un carácter. Son funciones de _búsqueda_ o _verificación_ . Estos métodos ayudan a encontrar información dentro de una cadena, encontrar la posición de un carácter o a verificar ciertas condiciones.( Si una cadena contiene otra..)
+ **1** Funciones que buscan valores o encuentran un índice de un carácter. Son funciones de ** _búsqueda_ o _verificación_ **. Estos métodos ayudan a encontrar información dentro de una cadena, encontrar la posición de un carácter o a verificar ciertas condiciones.( Si una cadena contiene otra..)
 
 
 
@@ -223,7 +223,7 @@ console.log(str.lastIndexOf("mar")); // Nos devuelve 29 que es el índice del ú
   
 
    
-2. Manipulación de contenido. Funciones que sirven para cambiar, extraer partes de la cadena o añadir.  
+**2** **_Manipulación de contenido_**. Funciones que sirven para cambiar, extraer partes de la cadena o añadir.  
 
 > **slice**. Es una función de división. Le tienes que dar un elemento y cuando lo encuentra nos dará el resto de la cadena a la derecha del índice que le hemos dado. También puede usar negativos para encontrar por ejemplo los últimos dígitos de algo. También sirve para agarrar un trozo de la cadena (pasas dos argumentos o dos índices para coger exactamente lo que quieres de la cadena. 
 
@@ -271,7 +271,7 @@ console.log(str.repeat(")); // Nos devuelve dos veces la misma cadena. "Estamos 
    
  
 
-3. Transformación. Cambian las letras o eliminan espacios en blanco. Cambian el caso de una cadena, ya sea a mayúsculas o a minúsculas.  
+**3** _**Transformación**_. Cambian las letras o eliminan espacios en blanco. Cambian el caso de una cadena, ya sea a mayúsculas o a minúsculas.  
 
 
 
