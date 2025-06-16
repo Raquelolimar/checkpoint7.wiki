@@ -113,6 +113,7 @@ Symbol ("id");
 #  FUNCIONES DE STRING EN JAVASCRIPT  
 
 ![Captura de pantalla 2025-06-10 203554](https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5)
+<img src="https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5" alt="Ejemplo de Captura de Pantalla" width="700">
 
 
 ***
