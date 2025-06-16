@@ -15,7 +15,7 @@ Fue creado con este fin. Una herramienta que cualquier navegador pueda entender.
   
   
 
-<img src="https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2" alt="Ejemplo de Captura de Pantalla" width="700">
+<img src="https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2" alt="Ejemplo de Captura de Pantalla" width="600">
 
 
 ***
@@ -30,7 +30,7 @@ Para construir algo para Apple o Android necesitas JavaScript.
  
 
  
-<img src="https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303" alt="Ejemplo de Captura de Pantalla" width="700">
+<img src="https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303" alt="Ejemplo de Captura de Pantalla" width="600">
 
 
 ***
@@ -320,7 +320,7 @@ console.log(str.toLowerCase("Estamos aprendiendo JavaScript")); // Nos devuelve 
 
  
 
-<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="600">  
+<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="500">  
 
 
 ***
@@ -412,7 +412,7 @@ Dentro de los condicionales también encontramos el operador ternario.
 
  
 
-<img src = "https://github.com/user-attachments/assets/879940bc-cb34-4b5d-925c-19ebfa922c97" alt =" Ejemplo Captura pantalla" width= "700">
+<img src = "https://github.com/user-attachments/assets/879940bc-cb34-4b5d-925c-19ebfa922c97" alt =" Ejemplo Captura pantalla" width= "600">
 
 ***
 
@@ -433,7 +433,7 @@ Los condicionales son importantes en los programas porque utilizándolos creas u
 
 
 
-<img src = "https://github.com/user-attachments/assets/4ab1e9f5-892b-4552-8564-91f07082af22" alt = "Ejemplo Captura pantalla" width= "700">  
+<img src = "https://github.com/user-attachments/assets/4ab1e9f5-892b-4552-8564-91f07082af22" alt = "Ejemplo Captura pantalla" width= "600">  
 
 
 ***
@@ -478,9 +478,8 @@ Todo el código lo guardamos dentro de la variable y nos devuelve "karate infant
 
  
 
-<img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" width="500">  
+<img src="https://github.com/user-attachments/assets/7d376d71-e051-4c46-83b7-55b37c8f5f4d" alt="Ejemplo Captura de pantalla" width="600">  
 
-![Captura de pantalla 2025-06-10 203531](https://github.com/user-attachments/assets/7d376d71-e051-4c46-83b7-55b37c8f5f4d)
 
 
 ***
