@@ -195,7 +195,7 @@ var str = "Estamos aprendiendo JavaScript";
 str.endsWith("t");
 console.log(str.endsWith("t")); // Nos devuelve true.
 str.endsWith ("JavaScript"); 
-console.log(str.endsWith("JavaScript"); // También es true.
+console.log(str.endsWith("JavaScript")); // También es true.
 ~~~  
 
 > **search**. Búsqueda. Lo que hace es mirar, buscar y cuando encuentra un patrón que coincide nos devuelve el índice en el que esté.  
@@ -231,7 +231,7 @@ console.log(str.lastIndexOf("mar")); // Nos devuelve 29 que es el índice del ú
    
 **2** **_Manipulación de contenido_**. Funciones que sirven para cambiar, extraer partes de la cadena o añadir.  
 
-> **slice**. Es una función de división. Le tienes que dar un elemento y cuando lo encuentra nos dará el resto de la cadena a la derecha del índice que le hemos dado. También puede usar negativos para encontrar por ejemplo los últimos dígitos de algo. También sirve para agarrar un trozo de la cadena (pasas dos argumentos o dos índices para coger exactamente lo que quieres de la cadena. 
+> **slice**. Es una función de división. Le tienes que dar un elemento y cuando lo encuentra nos dará el resto de la cadena a la derecha del índice que le hemos dado. También puede usar negativos para encontrar por ejemplo los últimos dígitos de algo. También sirve para agarrar un trozo de la cadena (pasas dos argumentos o dos índices para coger exactamente lo que quieres de la cadena.) 
 
 ~~~
 var str = "Estamos aprendiendo JavaScript";
@@ -364,7 +364,7 @@ if (number !== numberTwo) {
 ~~~
 if (number>= 16)}
     console.log("Puedes ver película en el cine");
-}
+
 ~~~  
 
 2. ## ELSE  
