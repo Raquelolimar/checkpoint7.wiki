@@ -449,8 +449,12 @@ console.log(respuesta);
 
 Todo el código lo guardamos dentro de la variable y nos devuelve "karate infantil".  
 
-![Captura de pantalla 2025-06-13 012120](https://github.com/user-attachments/assets/9560d57e-a3db-4ea0-84cd-42b3df7d4ba2)
-<img src= "https://github.com/user-attachments/assets/9560d57e-a3db-4ea0-84cd-42b3df7d4ba2" alt = "Ejemplo Captura de pantalla" width = "300">
+
+<img src= "https://github.com/user-attachments/assets/9560d57e-a3db-4ea0-84cd-42b3df7d4ba2" alt = "Ejemplo Captura de pantalla" width = "400">  
+
+
+***
+
 
 
  
@@ -555,7 +559,7 @@ Las expresiones de funciones son más modulares. Si necesitas algo para poder mo
 
 # "THIS" PALABRA CLAVE EN JAVASCRIPT
 
-S de cómo se llama una función. Entender _this_ es crucial para dominar JavaScript, especialmente al trabajar con objetos y programación orientada a objetos. El valor de esta palabra cambia siempre según el contexto en el que aparezca. Por este motivo es tan sumamente difícil darle un significado específico. Donde más se usa es dentro de objetos. 
+Es una palabra muy especial. Entender _this_ es crucial para dominar JavaScript, especialmente al trabajar con objetos y programación orientada a objetos. El valor de esta palabra cambia siempre según el contexto en el que aparezca. Por este motivo es tan sumamente difícil darle un significado específico. Donde más se usa es dentro de objetos. 
 
 En una función _this_ va a comportarse dependiendo de como se llame a la función. Se puede referir a lo que está haciendo esa función.  
 
