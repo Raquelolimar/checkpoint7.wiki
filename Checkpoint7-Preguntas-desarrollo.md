@@ -139,7 +139,8 @@ Lo primero no es crear una función, sino llamar a un atributo y luego incluirem
 var str = "Estamos aprendiendo JavaScript"; 
 ~~~  
 
-1. Funciones que buscan valores o encuentran un índice de un carácter. Son funciones de _búsqueda_ o _verificación_ . Estos métodos ayudan a encontrar información dentro de una cadena o a verificar ciertas condiciones.
+1. Funciones que buscan valores o encuentran un índice de un carácter. Son funciones de _búsqueda_ o _verificación_ . Estos métodos ayudan a encontrar información dentro de una cadena, encontrar la posición de un carácter o a verificar ciertas condiciones.( Si una cadena contiene otra..)
+
 
 
 > **charAT**. Esta función trabaja con el índex de la cadena. Al llamar a charAt y pasar un argumento queremos cualquier letra que esté en ese índex.  
@@ -270,22 +271,42 @@ console.log(str.repeat(")); // Nos devuelve dos veces la misma cadena. "Estamos 
    
  
 
-3. Funciones de segmentación y como encadenar funciones. Transforman la cadena completa o la dividen en partes. Cambian las letras o eliminan espacios en blanco.
+3. Transformación. Cambian las letras o eliminan espacios en blanco. Cambian el caso de una cadena, ya sea a mayúsculas o a minúsculas.  
 
-  
 
- 
 
 > **Trim**. Es una función muy útil y beneficiosa para limpiar datos, elementos, espacios en blanco.. Se puede encadenar con otras funciones.  
 
+  
 ~~~
-var nuevaCadena ="   Hola   ";
-nuevaCadena.Trim(); // Nos devolverá "Hola" sin espacios vacíos.
-~~~  
+var cadenaNueva= "    Hola   ";
+cadenaNueva.trim();
+console.log(cadenaNueva.trim()); // Nos devuelve Hola (sin ningún espacio al principio ni al final de la palabra).
+~~~
+
+
 
 > **toUpperCase**. Convierte todos los valores de la cadena en mayúsculas.  
 
-> **toLoweCase**. Convierte todos los valores de la cadena en minúsculas.
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.toUpperCase();
+console.log(str.toUpperCase("Estamos aprendiendo JavaScript));  // Nos devuelve ESTAMOS APRENDIENDO JAVASCRIPT
+~~~ 
+
+   
+
+ 
+
+> **toLoweCase**. Convierte todos los valores de la cadena en minúsculas.  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.toLowerCase();
+console.log(str.toLowerCase("Estamos aprendiendo JavaScript")); // Nos devuelve estamos aprendiendo javascript.
+~~~  
+
+
 
 
     
@@ -294,16 +315,7 @@ nuevaCadena.Trim(); // Nos devolverá "Hola" sin espacios vacíos.
 
 
 
-1. Obtener Subcadenas (Extraer partes de un string):
-Esta categoría se refiere a la capacidad de extraer una porción específica de una cadena de texto. Es una operación muy común para analizar o reestructurar datos textuales.  
 
-  
-
-2.Búsqueda y Reemplazo de Caracteres:
-Esta funcionalidad permite encontrar la posición de un carácter o una subcadena, verificar si una cadena contiene otra, o reemplazar partes de una cadena por otras.
-
-3. Modificación de la Cadena (Mayúsculas/Minúsculas, Recorte, División):
-Aquí se agrupan las operaciones que transforman la cadena completa o la dividen en partes, como cambiar el caso de las letras, eliminar espacios en blanco o convertirla en un array.
 
 
 
