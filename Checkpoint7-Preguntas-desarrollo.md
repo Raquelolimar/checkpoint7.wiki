@@ -1,7 +1,6 @@
 # DIFERENCIAS JAVASCRIPT Y OTROS LENGUAJES DE PROGRAMACIÓN  
 
-![Captura de pantalla 2025-06-16 151744](https://github.com/user-attachments/assets/6ba011f5-a836-4f17-9de0-74b42cf6774f)  
-<img src= "https://github.com/user-attachments/assets/6ba011f5-a836-4f17-9de0-74b42cf6774f" alt = "Ejemplo Captura de pantalla" width= "500">
+<img src= "https://github.com/user-attachments/assets/6ba011f5-a836-4f17-9de0-74b42cf6774f" alt = "Ejemplo Captura de pantalla" width= "600">
 
 ***
 
