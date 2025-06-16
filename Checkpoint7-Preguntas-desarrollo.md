@@ -25,7 +25,7 @@ Para construir algo para Apple o Android necesitas JavaScript.
 
   
 ![Captura de pantalla 2025-06-09 233557](https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303)
-<img src="https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303 "alt="Ejemplo de Captura de Pantalla" width="700">
+<img src="https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303" "alt="Ejemplo de Captura de Pantalla" width="700">
 
 
 ***
@@ -114,7 +114,7 @@ Symbol ("id");
 #  FUNCIONES DE STRING EN JAVASCRIPT  
 
 ![Captura de pantalla 2025-06-10 203554](https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5)
-<img src="https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5" alt="Ejemplo de Captura de Pantalla" width="700">
+<img src="https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5" alt="Ejemplo de Captura de Pantalla" width="500">
 
 
 ***
@@ -295,7 +295,7 @@ Aquí se agrupan las operaciones que transforman la cadena completa o la dividen
 
 ![Captura de pantalla 2025-06-11 012111](https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5)  
 
-
+<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" "alt="Ejemplo de Captura de Pantalla" width="500">
 ***
 
 
