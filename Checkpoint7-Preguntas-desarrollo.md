@@ -124,14 +124,22 @@ Una función te permite poner comportamiento en el código. No podemos crear las
 Las funciones nos permite realizar una tarea una y otra vez, sin tener que repetir el código todo el rato.  
 
 Con la forma en que funcionan las variables en JavaScript, cuando se pasan a funciones simplemente pasan un valor porque es difícil que cuando tienes una variable original quieras cambiarla. Sólo cambiaría si añadimos (lo que nos da con las funciones) a una nueva variable o podríamos conectarlo a otra función. 
+  
+
+Hay muchas funciones de cadena en JavaScript y muchos métodos para manipular estas cadenas. La utilidad de cada método nos sirve dependiendo de lo que necesites hacer en cada momento.  
+
+Aunque ya hemos dicho que hay muchas funciones hay algunas muy comunes y muy útiles.  
+
 
 Lo primero no es crear una función, sino llamar a un atributo y luego incluiremos nuestras funciones.  
+
+   
 
 ~~~
 var str = "Estamos aprendiendo JavaScript"; 
 ~~~  
 
-1. Funciones que buscan valores o encuentran un índice de un carácter.  
+1. Funciones que buscan valores o encuentran un índice de un carácter. Son funciones de _búsqueda_ o _verificación_ . Estos métodos ayudan a encontrar información dentro de una cadena o a verificar ciertas condiciones.
 
 
 > **charAT**. Esta función trabaja con el índex de la cadena. Al llamar a charAt y pasar un argumento queremos cualquier letra que esté en ese índex.  
@@ -153,17 +161,7 @@ console.log(str.charAt (350)); // No devuelve nada.
 
 Si llamas a un índice que no existe en nuestra cadena(350) nos devuelve una cadena vacía. Esto es bueno pero también puede confundir. A veces es mejor que te den error. Pero lo que nos dice es que no encontró nada en ese índice.
 
-> **concat** es una función que es una abreviatura de concatenar. No cambia la cadena , sólo cambia el valor. Sirve para conectar dos frases, palabras.  
-
-~~~
-var str = "Estamos aprendiendo JavaScript";
-str.concat (" y vamos poco a poco");
-console.log(str.concat(" y vamos poco a poco")); // Nos devuelve "Estamos aprendiendo JavaScript y vamos poco a poco"
-~~~  
-
-Combina lo que le hemos pasado como argumento a concat y lo pone al final de la primera cadena.  
-
-**concat** no cambia la cadena original, simplemente cambiamos el valor. Para conectar las dos frases permanentemente tendríamos que crear una nueva cadena.  
+ 
 
 > **Includes**. Sirve para ver si algún valor está incluido en la cadena (string). Es una función muy sencilla, puedes pasar cualquier cosa y si está en la cadena original nos dará "true" y si no lo encuentra dará "false".  
 
@@ -193,39 +191,16 @@ str.endsWith ("JavaScript");
 console.log(str.endsWith("JavaScript"); // También es true.
 ~~~  
 
-> **repeat** . Como argumento puedo pasar las veces que quiera repetir una cadena. Lo repite las veces que le digas y lo incluye todo en una sola cadena. No altera la cadena original. Sólo devuelve un valor. Es difícil que quieras cambiar la variable original. Si quieres hacerlo deberías crear una nueva variable.  
-
-~~~
-var str = "Estamos aprendiendo JavaScript";
-str.repeat(2);
-console.log(str.repeat(")); // Nos devuelve dos veces la misma cadena. "Estamos aprendiendo JavaScriptEstamos aprendiendo JavaScript".
-~~~  
-
-
-
-   
-2. Expresiones regulares para encontrar patrones en datos basados en cadenas. Permiten encontrar la posición de un carácter o verficar si una caden contiene otra o reemplazar parte de una cadena por otra.
-
-Es un sistema de comparación de patrones. Está disponible en todos los lenguajes de programación.  
-
-> **str.match** . Es una función de coincidencia. Tomará una expresión regular y nos dirá si es una coincidencia. La capacidad de usar esto es para ver si algo contra lo que quieres verificar es una coincidencia o no. Se usa por ejemplo para validar formularios. Cuando tienen que poner un correo electrónico y tienes que asegurarte de que se escribe correctamente coincidiendo lo que ponen con un patrón de lo que es un correo electrónico. Si lo que escribe la gente sigue los patrones de un correo electrónico sería una coincidencia y el correo electrónico seguiría adelante. Sino tendfrías que poner un correo válido.  
-
-> **replace**. Reemplaza algo para que no se repita. Tienes que darle dos argumentos, el primero es lo que está buscando y el segundo separado por una coma es lo que quiero reemplazar. Puedes pasar una expresión regular como primer argumento porque hay veces en las que no sabes lo que estas buscando.  
-
-~~~
-var str = "Estamos aprendiendo JavaScript";
-str.replace("aprendiendo", "jugando");
-console.log(str.replace("aprendiendo", "jugando")) // Nos daría "Estamos jugando JavaScript".
-~~~  
-
 > **search**. Búsqueda. Lo que hace es mirar, buscar y cuando encuentra un patrón que coincide nos devuelve el índice en el que esté.  
 
 ~~~
 var nuevaCadena = "El mar está precioso pero el mar es peligroso";
 str.search("p");
 console.log(str.search("p")); // Esto nos devuelve 9. Donde encuentra "p".
-~~~
-   
+~~~  
+
+Hay algunas funciones que lo que buscan es un índice determinado. Donde podemos encontrar determinada palabra o caracter.  
+
 
 > **indexOf**. Le tienes que dar un argumento para que lo busque, busca en toda la cadena y una vez que encuentra lo que estamos buscando nos da su índice, si hay dos palabras o letras o atributos iguales siempre nos va a dar el índice del primero que encuentre.  
 
@@ -242,11 +217,12 @@ console.log(str.indexOf("mar")); // Nos devuelve 3 que es el índice donde se en
 var nuevaCadena = "El mar está precioso pero el mar es peligroso";
 str.lastIndexOf("mar");
 console.log(str.lastIndexOf("mar")); // Nos devuelve 29 que es el índice del último mar que encuentra.
-~~~  
-
-3. Funciones de segmentación y como encadenar funciones. Transforman la cadena completa o la dividen en partes. Cambian las letras o eliminan espacios en blanco.
+~~~ 
 
   
+
+   
+2. Manipulación de contenido. Funciones que sirven para cambiar, extraer partes de la cadena o añadir.  
 
 > **slice**. Es una función de división. Le tienes que dar un elemento y cuando lo encuentra nos dará el resto de la cadena a la derecha del índice que le hemos dado. También puede usar negativos para encontrar por ejemplo los últimos dígitos de algo. También sirve para agarrar un trozo de la cadena (pasas dos argumentos o dos índices para coger exactamente lo que quieres de la cadena. 
 
@@ -255,7 +231,50 @@ var str = "Estamos aprendiendo JavaScript";
 str.slice(9); // Nos daría "aprendiendo JavaScript".
 str.slice(-11); // Nos daría "JavaScript".
 str.slice(10,20); // Nos devuelve "aprendiendo".(Del índice 10 al 20 lo que esté en la cadena).  
+~~~   
+
+
+ 
+
+> **str.match** . Es una función de coincidencia. Tomará una expresión regular y nos dirá si es una coincidencia. La capacidad de usar esto es para ver si algo contra lo que quieres verificar es una coincidencia o no. Se usa por ejemplo para validar formularios. Cuando tienen que poner un correo electrónico y tienes que asegurarte de que se escribe correctamente coincidiendo lo que ponen con un patrón de lo que es un correo electrónico. Si lo que escribe la gente sigue los patrones de un correo electrónico sería una coincidencia y el correo electrónico seguiría adelante. Sino tendfrías que poner un correo válido.  
+
+> **replace**. Reemplaza algo para que no se repita. Tienes que darle dos argumentos, el primero es lo que está buscando y el segundo separado por una coma es lo que quiero reemplazar. Puedes pasar una expresión regular como primer argumento porque hay veces en las que no sabes lo que estas buscando.  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.replace("aprendiendo", "jugando");
+console.log(str.replace("aprendiendo", "jugando")) // Nos daría "Estamos jugando JavaScript".
 ~~~  
+
+  
+
+> **concat** es una función que es una abreviatura de concatenar. No cambia la cadena , sólo cambia el valor. Sirve para conectar dos frases, palabras.  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.concat (" y vamos poco a poco");
+console.log(str.concat(" y vamos poco a poco")); // Nos devuelve "Estamos aprendiendo JavaScript y vamos poco a poco"
+~~~  
+
+Combina lo que le hemos pasado como argumento a concat y lo pone al final de la primera cadena.  
+
+**concat** no cambia la cadena original, simplemente cambiamos el valor. Para conectar las dos frases permanentemente tendríamos que crear una nueva cadena.   
+
+> **repeat** . Como argumento puedo pasar las veces que quiera repetir una cadena. Lo repite las veces que le digas y lo incluye todo en una sola cadena. No altera la cadena original. Sólo devuelve un valor. Es difícil que quieras cambiar la variable original. Si quieres hacerlo deberías crear una nueva variable.  
+
+~~~
+var str = "Estamos aprendiendo JavaScript";
+str.repeat(2);
+console.log(str.repeat(")); // Nos devuelve dos veces la misma cadena. "Estamos aprendiendo JavaScriptEstamos aprendiendo JavaScript".
+~~~
+   
+ 
+
+3. Funciones de segmentación y como encadenar funciones. Transforman la cadena completa o la dividen en partes. Cambian las letras o eliminan espacios en blanco.
+
+  
+
+ 
 
 > **Trim**. Es una función muy útil y beneficiosa para limpiar datos, elementos, espacios en blanco.. Se puede encadenar con otras funciones.  
 
@@ -427,7 +446,7 @@ Todo el código lo guardamos dentro de la variable y nos devuelve "karate infant
 # DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN 
 
  
-![Captura de pantalla 2025-06-10 203110](https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4)
+
 <img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" width="700">
 
 ***
@@ -603,7 +622,11 @@ Objeto.alert();   En este caso _`this`_ está vinculada a "Objeto". Nos da como 
 Objeto.anidarObj.alert();  En este otro caso _`this`_ está vinculada a `anidarObj`. Nos da como salida 40 años
 ~~~  
 
- 
+
+***  
+
+
+
 <img src="https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a" alt="Ejemplo Captura de pantalla" width="700">  
 
 
