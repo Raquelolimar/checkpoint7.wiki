@@ -410,6 +410,13 @@ Dentro de los condicionales también encontramos el operador ternario.
 # OPERADOR TERNARIO  
 
 
+![Captura de pantalla 2025-06-16 153558](https://github.com/user-attachments/assets/879940bc-cb34-4b5d-925c-19ebfa922c97)  
+
+<img src = "https://github.com/user-attachments/assets/879940bc-cb34-4b5d-925c-19ebfa922c97" alt =" Ejemplo Captura pantalla" width= "500">
+
+***
+
+
 El operador ternario es una forma abreviada de escribir una sentencia _if..else_ simple en una sola línea. Es útil para asignaciones condicionales de valores o para expresiones cortas. Sólo se pueden poner dos sentencias. Si tenemos más condiciones es mejor usar los condicionales simples.  
 
 ~~~
@@ -421,7 +428,17 @@ console.log(mensaje);
 
 Este código nos dará como resultado la sentencia "Puedes comprarlo."  
 
-Los condicionales son importantes en los programas porque utilizándolos creas una lógica y es dinámica. Permites que el código reaccione de una forma determinada dependiendo de las circunstancias. 
+Los condicionales son importantes en los programas porque utilizándolos creas una lógica y es dinámica. Permites que el código reaccione de una forma determinada dependiendo de las circunstancias.  
+
+![Captura de pantalla 2025-06-16 153540](https://github.com/user-attachments/assets/4ab1e9f5-892b-4552-8564-91f07082af22) 
+
+
+<img src = "https://github.com/user-attachments/assets/4ab1e9f5-892b-4552-8564-91f07082af22" alt = "Ejemplo Captura pantalla" width= "500">  
+
+
+***
+
+
 
 ~~~
 function ageKarate(age) {
@@ -460,7 +477,6 @@ Todo el código lo guardamos dentro de la variable y nos devuelve "karate infant
 # DECLARACIÓN DE FUNCIÓN O EXPRESIÓN DE FUNCIÓN 
 
  
-![Captura de pantalla 2025-06-10 203531](https://github.com/user-attachments/assets/5ce9a0b2-d0cc-45de-b6c1-6d9e458c19f0)
 
 <img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" width="500">
 
