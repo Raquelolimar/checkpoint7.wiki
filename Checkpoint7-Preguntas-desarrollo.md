@@ -113,7 +113,7 @@ Symbol ("id");
 #  FUNCIONES DE STRING EN JAVASCRIPT  
 
 ![Captura de pantalla 2025-06-10 203554](https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5)
-<img src="https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5" alt="Ejemplo de Captura de Pantalla" width="500">
+<img src="https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5" alt="Ejemplo de Captura de Pantalla" width="600">
 
 
 ***
@@ -294,7 +294,9 @@ Aquí se agrupan las operaciones que transforman la cadena completa o la dividen
 
 ![Captura de pantalla 2025-06-11 012111](https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5)  
 
-<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="500">
+<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="600">  
+
+
 ***
 
 
@@ -426,7 +428,7 @@ Todo el código lo guardamos dentro de la variable y nos devuelve "karate infant
 
  
 ![Captura de pantalla 2025-06-10 203110](https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4)
-<img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" with="700">
+<img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" width="700">
 
 ***
 
@@ -602,7 +604,9 @@ Objeto.anidarObj.alert();  En este otro caso _`this`_ está vinculada a `anidarO
 ~~~  
 
 ![Captura de pantalla 2025-06-12 011412](https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a)  
-<img src="https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a" alt="Ejemplo Captura de pantalla" with="700">
+<img src="https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a" alt="Ejemplo Captura de pantalla" width="700">  
+
+
 
 ***  
 
