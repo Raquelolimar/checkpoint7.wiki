@@ -1,5 +1,12 @@
 # DIFERENCIAS JAVASCRIPT Y OTROS LENGUAJES DE PROGRAMACIÓN  
 
+![Captura de pantalla 2025-06-16 151744](https://github.com/user-attachments/assets/6ba011f5-a836-4f17-9de0-74b42cf6774f)  
+
+
+***
+
+  
+
 * JavaScript es el ***único*** lenguaje de programación que un navegador web puede entender. Todos los demás necesitan un servidor para que construya todos los procesos y muestre el código de una manera que el navegador pueda interpretar.  
 
 Fue creado con este fin. Una herramienta que cualquier navegador pueda entender. Cuando escribes código JavaScript simplemente lo pones en el navegador, este lo analiza, lo interpreta y lo ejecuta.  
@@ -112,8 +119,8 @@ Symbol ("id");
 
 #  FUNCIONES DE STRING EN JAVASCRIPT  
 
-![Captura de pantalla 2025-06-10 203554](https://github.com/user-attachments/assets/961172f8-8d84-40c9-8111-01c8fd34eea5)
 
+![Captura de pantalla 2025-06-16 151507](https://github.com/user-attachments/assets/0b34ee12-246b-4587-a58f-2fb037f79234)
 
 
 ***
@@ -305,17 +312,6 @@ var str = "Estamos aprendiendo JavaScript";
 str.toLowerCase();
 console.log(str.toLowerCase("Estamos aprendiendo JavaScript")); // Nos devuelve estamos aprendiendo javascript.
 ~~~  
-
-
-
-
-    
- 
-
-
-
-
-
 
 
 
