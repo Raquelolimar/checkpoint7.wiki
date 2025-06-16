@@ -8,7 +8,7 @@ Fue creado con este fin. Una herramienta que cualquier navegador pueda entender.
 
   
   
-![Captura de pantalla 2025-06-09 230554](https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2 with:200px)
+![Captura de pantalla 2025-06-09 230554](https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2){with=200}
 
 
 ***
