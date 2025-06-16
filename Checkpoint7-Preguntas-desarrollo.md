@@ -8,7 +8,7 @@ Fue creado con este fin. Una herramienta que cualquier navegador pueda entender.
 
   
   
-![Captura de pantalla 2025-06-09 230554](https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2)
+
 <img src="https://github.com/user-attachments/assets/24c157a8-8b56-4e8a-9582-d5f71046adf2" alt="Ejemplo de Captura de Pantalla" width="700">
 
 
@@ -23,8 +23,7 @@ Para construir algo para Apple o Android necesitas JavaScript.
 
  
 
-  
-![Captura de pantalla 2025-06-09 233557](https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303)
+ 
 <img src="https://github.com/user-attachments/assets/9b430324-fe08-45a1-809c-0e6fbc878303" alt="Ejemplo de Captura de Pantalla" width="700">
 
 
@@ -295,7 +294,7 @@ Aquí se agrupan las operaciones que transforman la cadena completa o la dividen
 
 ![Captura de pantalla 2025-06-11 012111](https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5)  
 
-<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" "alt="Ejemplo de Captura de Pantalla" width="500">
+<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="500">
 ***
 
 
@@ -427,7 +426,7 @@ Todo el código lo guardamos dentro de la variable y nos devuelve "karate infant
 
  
 ![Captura de pantalla 2025-06-10 203110](https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4)
-
+<img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" with="700">
 
 ***
 
@@ -603,7 +602,7 @@ Objeto.anidarObj.alert();  En este otro caso _`this`_ está vinculada a `anidarO
 ~~~  
 
 ![Captura de pantalla 2025-06-12 011412](https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a)  
-
+<img src="https://github.com/user-attachments/assets/cb12c0d8-0a0e-431f-8911-ecadaed1ba9a" alt="Ejemplo Captura de pantalla" with="700">
 
 ***  
 
