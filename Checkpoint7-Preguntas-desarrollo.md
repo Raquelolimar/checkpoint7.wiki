@@ -410,9 +410,9 @@ Dentro de los condicionales también encontramos el operador ternario.
 # OPERADOR TERNARIO  
 
 
-![Captura de pantalla 2025-06-16 153558](https://github.com/user-attachments/assets/879940bc-cb34-4b5d-925c-19ebfa922c97)  
+ 
 
-<img src = "https://github.com/user-attachments/assets/879940bc-cb34-4b5d-925c-19ebfa922c97" alt =" Ejemplo Captura pantalla" width= "500">
+<img src = "https://github.com/user-attachments/assets/879940bc-cb34-4b5d-925c-19ebfa922c97" alt =" Ejemplo Captura pantalla" width= "700">
 
 ***
 
@@ -430,10 +430,10 @@ Este código nos dará como resultado la sentencia "Puedes comprarlo."
 
 Los condicionales son importantes en los programas porque utilizándolos creas una lógica y es dinámica. Permites que el código reaccione de una forma determinada dependiendo de las circunstancias.  
 
-![Captura de pantalla 2025-06-16 153540](https://github.com/user-attachments/assets/4ab1e9f5-892b-4552-8564-91f07082af22) 
 
 
-<img src = "https://github.com/user-attachments/assets/4ab1e9f5-892b-4552-8564-91f07082af22" alt = "Ejemplo Captura pantalla" width= "500">  
+
+<img src = "https://github.com/user-attachments/assets/4ab1e9f5-892b-4552-8564-91f07082af22" alt = "Ejemplo Captura pantalla" width= "700">  
 
 
 ***
@@ -478,7 +478,10 @@ Todo el código lo guardamos dentro de la variable y nos devuelve "karate infant
 
  
 
-<img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" width="500">
+<img src="https://github.com/user-attachments/assets/b1d69e69-fddc-45e9-abbf-d5597502a6c4" alt="Ejemplo Captura de pantalla" width="500">  
+
+![Captura de pantalla 2025-06-10 203531](https://github.com/user-attachments/assets/7d376d71-e051-4c46-83b7-55b37c8f5f4d)
+
 
 ***
 
