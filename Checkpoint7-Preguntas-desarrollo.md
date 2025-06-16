@@ -320,7 +320,7 @@ console.log(str.toLowerCase("Estamos aprendiendo JavaScript")); // Nos devuelve 
 
  
 
-<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="500">  
+<img src="https://github.com/user-attachments/assets/bc10066c-25c2-4b14-8428-592413e868f5" alt="Ejemplo de Captura de Pantalla" width="600">  
 
 
 ***
